@@ -1,0 +1,11 @@
+# Keep Godot and tooling sources consistent across platforms.
+* text=auto eol=lf
+
+*.png binary
+*.ogg binary
+*.wav binary
+*.ttf binary
+*.zip binary
+
+# Preserve upstream font licenses verbatim.
+assets/fonts/*-OFL.txt -text -whitespace

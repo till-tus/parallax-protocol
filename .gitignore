@@ -1,0 +1,35 @@
+# Godot editor state and local export credentials. Keep .import and .uid
+# sidecars, project.godot and export_presets.cfg under version control.
+/.godot/
+/export_credentials.cfg
+*.translation
+
+# Portable toolchain, scratch files, test output and packaged builds
+/.tools/
+/.work/
+/dist/
+/build/
+*.pck
+*.pdb
+*.log
+*.tmp
+*.godot-tmp
+
+# Local game profiles and recovery copies
+*.sav
+*.sav.new
+*.sav.backup
+
+# Python tooling
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+
+# Local settings and desktop metadata
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+Desktop.ini

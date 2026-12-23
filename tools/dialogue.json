@@ -1,0 +1,161 @@
+{
+  "ayla": {
+    "source": "ayla",
+    "voice_id": "voice_vc_e73ffe29789c_5754fcb667d24ef883ee41e10a227d30",
+    "lines": [
+      {"cue": "select", "start": 0.35, "end": 3.15, "text": "Give me three seconds. I'll make it four."},
+      {"cue": "charm", "start": 4.3, "end": 5.8, "text": "Oh, that's going on the suit."},
+      {"cue": "streak", "start": 7, "end": 8.35, "text": "Read you like a book!"},
+      {"cue": "power", "start": 9.55, "end": 10.48, "text": "Slow down!"},
+      {"cue": "critical", "start": 11.7, "end": 13.05, "text": "Can't take another."},
+      {"cue": "signal", "start": 14.25, "end": 16.58, "text": "Wait. Someone just waved back."},
+      {"cue": "revive", "start": 17.84, "end": 19.65, "text": "I'm back. Keep moving!"},
+      {"cue": "power_alt", "start": 20.86, "end": 22.07, "text": "My turn!"},
+      {"cue": "boss", "start": 23.25, "end": 25.15, "text": "Big target. Small window."},
+      {"cue": "perfect", "start": 26.36, "end": 27.56, "text": "Right on time."},
+      {"cue": "streak_alt", "start": 28.75, "end": 29.88, "text": "Too late!"},
+      {"cue": "hit", "start": 31.12, "end": 32.45, "text": "Ah! My ribs!"}
+    ]
+  },
+  "ivo": {
+    "source": "ivo",
+    "voice_id": "voice_vc_e73ffe29789c_026475c661634aaa8773a5d45acf64ac",
+    "lines": [
+      {"cue": "select", "start": 0.35, "end": 3.15, "text": "You want a door? I'll make you one."},
+      {"cue": "charm", "start": 4.3, "end": 5.8, "text": "Oh, I'm bolting this on."},
+      {"cue": "streak", "start": 7, "end": 8.35, "text": "Ha! There they go!"},
+      {"cue": "power", "start": 9.55, "end": 10.48, "text": "Heads down!"},
+      {"cue": "critical", "start": 11.7, "end": 13.05, "text": "Suit's torn!"},
+      {"cue": "signal", "start": 14.25, "end": 16.58, "text": "Hold on, crew. I'm coming through."},
+      {"cue": "revive", "start": 17.84, "end": 19.65, "text": "Woo! Still got a pulse!"},
+      {"cue": "power_alt", "start": 20.86, "end": 22.07, "text": "Fire in the hole!"},
+      {"cue": "boss", "start": 23.25, "end": 25.15, "text": "How big's your fuel tank?"},
+      {"cue": "perfect", "start": 26.36, "end": 27.56, "text": "Locked and loaded!"},
+      {"cue": "streak_alt", "start": 28.75, "end": 29.88, "text": "Keep 'em coming!"},
+      {"cue": "hit", "start": 31.12, "end": 32.45, "text": "Ow! Damn it!"}
+    ]
+  },
+  "sora": {
+    "source": "sora2",
+    "voice_id": "voice_vc_e73ffe29789c_6b6210d1f3e849fe88f10077ea11df6b",
+    "lines": [
+      {"cue": "select", "start": 0.35, "end": 3.15, "text": "My crew's still in there. Open the airlock."},
+      {"cue": "charm", "start": 4.3, "end": 5.8, "text": "That'll hold."},
+      {"cue": "streak", "start": 7, "end": 8.35, "text": "Who's next?"},
+      {"cue": "power", "start": 9.55, "end": 10.48, "text": "Shields up!"},
+      {"cue": "critical", "start": 11.7, "end": 13.05, "text": "Armor's gone!"},
+      {"cue": "signal", "start": 14.25, "end": 16.58, "text": "I know that voice. Hold on."},
+      {"cue": "revive", "start": 17.84, "end": 19.65, "text": "I'm up. Push forward!"},
+      {"cue": "power_alt", "start": 20.86, "end": 22.07, "text": "Try me!"},
+      {"cue": "boss", "start": 23.25, "end": 25.15, "text": "Eyes on me, big guy."},
+      {"cue": "perfect", "start": 26.36, "end": 27.56, "text": "Back on target."},
+      {"cue": "streak_alt", "start": 28.75, "end": 29.88, "text": "Stay down!"},
+      {"cue": "hit", "start": 31.12, "end": 32.45, "text": "I'm hit!"}
+    ]
+  },
+  "pax": {
+    "source": "pax3",
+    "voice_id": "voice_vc_e73ffe29789c_dc4e0b437c4444bcb7bd0e1e63f024b5",
+    "lines": [
+      {"cue": "select", "start": 0.35, "end": 3.15, "text": "I ran the numbers. They should run too."},
+      {"cue": "charm", "start": 4.3, "end": 5.8, "text": "Mine, apparently."},
+      {"cue": "streak", "start": 7, "end": 8.35, "text": "Lost count."},
+      {"cue": "power", "start": 9.55, "end": 10.48, "text": "Collapse!"},
+      {"cue": "critical", "start": 11.7, "end": 13.05, "text": "Hull critical."},
+      {"cue": "signal", "start": 14.25, "end": 16.58, "text": "I recognize those voices."},
+      {"cue": "revive", "start": 17.84, "end": 19.65, "text": "Reboot complete."},
+      {"cue": "power_alt", "start": 20.86, "end": 22.07, "text": "Converge!"},
+      {"cue": "boss", "start": 23.25, "end": 25.15, "text": "You exceed the weight limit."},
+      {"cue": "perfect", "start": 26.36, "end": 27.56, "text": "Optimal."},
+      {"cue": "streak_alt", "start": 28.75, "end": 29.88, "text": "Subtracted."},
+      {"cue": "hit", "start": 31.12, "end": 32.45, "text": "Fault detected."}
+    ]
+  },
+  "lumi": {
+    "source": "lumi3",
+    "voice_id": "voice_vc_e73ffe29789c_5dacfb73707a42d994d707a5b59d06cb",
+    "lines": [
+      {"cue": "select", "start": 0.35, "end": 3.15, "text": "I need a live sample. Just one."},
+      {"cue": "charm", "start": 4.3, "end": 5.8, "text": "Oh, that's a keeper."},
+      {"cue": "streak", "start": 7, "end": 8.35, "text": "Ha. Beautiful."},
+      {"cue": "power", "start": 9.55, "end": 10.48, "text": "Freeze!"},
+      {"cue": "critical", "start": 11.7, "end": 13.05, "text": "Fingers going numb."},
+      {"cue": "signal", "start": 14.25, "end": 16.58, "text": "Those are my lab lights. They're on!"},
+      {"cue": "revive", "start": 17.84, "end": 19.65, "text": "Still warm. Good."},
+      {"cue": "power_alt", "start": 20.86, "end": 22.07, "text": "Ice up!"},
+      {"cue": "boss", "start": 23.25, "end": 25.15, "text": "How big's the freezer?"},
+      {"cue": "perfect", "start": 26.36, "end": 27.56, "text": "Like clockwork."},
+      {"cue": "streak_alt", "start": 28.75, "end": 29.88, "text": "Next specimen?"},
+      {"cue": "hit", "start": 31.12, "end": 32.45, "text": "Ah! That stings!"}
+    ]
+  },
+  "niko": {
+    "source": "niko2",
+    "voice_id": "voice_vc_e73ffe29789c_0cda9d735c484b0db75882920c315c30",
+    "lines": [
+      {"cue": "select", "start": 0.35, "end": 3.15, "text": "If it sparks, I can work with it."},
+      {"cue": "charm", "start": 4.3, "end": 5.8, "text": "Fits like a glove."},
+      {"cue": "streak", "start": 7, "end": 8.35, "text": "Ha! Chain reaction!"},
+      {"cue": "power", "start": 9.55, "end": 10.48, "text": "Sic 'em!"},
+      {"cue": "critical", "start": 11.7, "end": 13.05, "text": "Suit's barely holding."},
+      {"cue": "signal", "start": 14.25, "end": 16.58, "text": "Mess hall lights. Someone's home."},
+      {"cue": "revive", "start": 17.84, "end": 19.65, "text": "Ha! That fixed it!"},
+      {"cue": "power_alt", "start": 20.86, "end": 22.07, "text": "Cover me, lass!"},
+      {"cue": "boss", "start": 23.25, "end": 25.15, "text": "I'll need a bigger wrench."},
+      {"cue": "perfect", "start": 26.36, "end": 27.56, "text": "Good contact!"},
+      {"cue": "streak_alt", "start": 28.75, "end": 29.88, "text": "All wired up!"},
+      {"cue": "hit", "start": 31.12, "end": 32.45, "text": "Ah! That's hot!"}
+    ]
+  },
+  "vega": {
+    "source": "vega2",
+    "voice_id": "voice_vc_e73ffe29789c_4f7a3d20a1a742b4aae1f89bed235134",
+    "lines": [
+      {"cue": "select", "start": 0.35, "end": 3.15, "text": "Hear that hum? That's my target."},
+      {"cue": "charm", "start": 4.3, "end": 5.8, "text": "I like that sound."},
+      {"cue": "streak", "start": 7, "end": 8.35, "text": "Ha! In the pocket!"},
+      {"cue": "power", "start": 9.55, "end": 10.48, "text": "Back at you!"},
+      {"cue": "critical", "start": 11.7, "end": 13.05, "text": "Can't hear a thing!"},
+      {"cue": "signal", "start": 14.25, "end": 16.58, "text": "That's a heartbeat. I've got a heartbeat."},
+      {"cue": "revive", "start": 17.84, "end": 19.65, "text": "I got my rhythm back!"},
+      {"cue": "power_alt", "start": 20.86, "end": 22.07, "text": "Rewind!"},
+      {"cue": "boss", "start": 23.25, "end": 25.15, "text": "You're loud. I'll fix that."},
+      {"cue": "perfect", "start": 26.36, "end": 27.56, "text": "On the beat!"},
+      {"cue": "streak_alt", "start": 28.75, "end": 29.88, "text": "There's the echo!"},
+      {"cue": "hit", "start": 31.12, "end": 32.45, "text": "Ah! My ears!"}
+    ]
+  },
+  "mica": {
+    "source": "mica",
+    "voice_id": "voice_vc_e73ffe29789c_19679c9d810046b09ae73c6c3acfd041",
+    "lines": [
+      {"cue": "select", "start": 0.35, "end": 3.15, "text": "You called for backup? How many of me?"},
+      {"cue": "charm", "start": 4.3, "end": 5.8, "text": "Dibs!"},
+      {"cue": "streak", "start": 7, "end": 8.35, "text": "That one's mine too!"},
+      {"cue": "power", "start": 9.55, "end": 10.48, "text": "Split up!"},
+      {"cue": "critical", "start": 11.7, "end": 13.05, "text": "I'm down to one life!"},
+      {"cue": "signal", "start": 14.25, "end": 16.58, "text": "That's our crew. Both of us heard it."},
+      {"cue": "revive", "start": 17.84, "end": 19.65, "text": "Miss me? I'm back!"},
+      {"cue": "power_alt", "start": 20.86, "end": 22.07, "text": "Make it two!"},
+      {"cue": "boss", "start": 23.25, "end": 25.15, "text": "Bet I can take you solo."},
+      {"cue": "perfect", "start": 26.36, "end": 27.56, "text": "Beat you to it!"},
+      {"cue": "streak_alt", "start": 28.75, "end": 29.88, "text": "Ha! Double or nothing!"},
+      {"cue": "hit", "start": 31.12, "end": 32.45, "text": "Ow! My tail!"}
+    ]
+  },
+  "control": {
+    "source": "control",
+    "voice_id": "voice_vc_e73ffe29789c_350a65a525514e688206de38b445bd41",
+    "lines": [
+      {"cue": "launch", "start": 0.4, "end": 3.5, "text": "Meridian here. The crew's trapped in a time loop."},
+      {"cue": "objective", "start": 4.9, "end": 8.3, "text": "Close all five circuits. That's how we get them out."},
+      {"cue": "check_in", "start": 9.7, "end": 12.25, "text": "I've got your signal. Channel's yours."},
+      {"cue": "first_circuit", "start": 13.65, "end": 16.05, "text": "First circuit's live. Four to go."},
+      {"cue": "responding", "start": 17.45, "end": 20.59, "text": "Wait. That's the crew. They're calling back!"},
+      {"cue": "singularity", "start": 21.99, "end": 25.94, "text": "Last circuit. Inside the singularity. Bring them home."},
+      {"cue": "victory", "start": 27.34, "end": 31.24, "text": "They're out. I've got everyone. You did it."},
+      {"cue": "continuum", "start": 32.64, "end": 35.44, "text": "Continuum is live. Hold that chamber."},
+      {"cue": "lost", "start": 36.84, "end": 39.64, "text": "I've lost your signal. Pulling you back."}
+    ]
+  }
+}

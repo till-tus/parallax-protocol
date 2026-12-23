@@ -1,0 +1,17 @@
+group,hero,labs,attempts,first_guardian,last_sector,wins,median_rooms
+skilled,Ayla Noor,0,16,16,12,9,40.0
+skilled,Ivo Kade,0,16,16,4,2,28.0
+skilled,Sora Venn,0,16,16,7,6,31.0
+skilled,PAX-9,0,16,16,6,3,26.0
+skilled,Lumi Bell,0,16,16,5,3,27.0
+skilled,Dr. Niko Sen,0,16,16,7,4,21.0
+skilled,Vega Rhee,0,16,16,4,3,21.0
+skilled,Mica,0,16,16,4,2,25.0
+veteran,Ayla Noor,37,16,16,5,2,26.0
+veteran,Ivo Kade,37,16,15,6,4,28.5
+veteran,Sora Venn,37,16,16,5,1,26.5
+veteran,PAX-9,37,16,16,7,2,31.5
+veteran,Lumi Bell,37,16,16,4,1,28.5
+veteran,Dr. Niko Sen,37,16,16,4,1,27.5
+veteran,Vega Rhee,37,16,16,3,0,24.0
+veteran,Mica,37,16,16,3,1,27.0

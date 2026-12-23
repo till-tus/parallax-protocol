@@ -1,0 +1,385 @@
+career,attempt,seed,hero,labs,cleared,bosses,kills,data,funds,upgrades,win,death,revive,damage,heal,activated,spent,money,gun,pendant,tier,peak,elapsed,hp,salvage,refresh,other,stier,pair,mods,purchased_ranks,findings
+1,1,782020,Ayla Noor,0,13,1,134,12,1,2,0,The_Choir,0,235,16,15,2,34,fire,vial,1,-1,256,0,0,0,glass,1,quench,1,2,ice=2 shoe=1 donut=1
+1,2,782751,Ivo Kade,0,6,0,71,10,4,1,0,The_Iris,0,107,0,6,0,61,rocket,moth,1,-1,118,0,0,0,-,0,-,0,1,twin=1 time=1
+1,3,783482,Sora Venn,0,15,1,166,13,2,2,0,Magnetar,0,282,16,19,2,35,tesla,glass,1,-1,310,0,1,0,jar,1,resonator,1,2,time=1 donut=2 mint=1 bolt=2
+1,4,784213,PAX-9,0,7,0,81,10,4,1,0,The_Iris,0,112,0,12,0,98,bounce,glass,1,-1,118,0,0,0,-,0,-,0,1,shield=1
+1,5,784944,Ayla Noor,2,40,4,643,23,6,4,0,Event_Horizon,0,580,96,52,6,203,fire,vial,1,0,779,0,3,0,jar,2,aurora,1,2,ice=1 liner=2 shoe=2 steady=2 magnet=2 bolt=2 ufo=2
+1,6,785675,Vega Rhee,0,27,3,338,21,0,3,0,Carillon,0,429,160,28,0,380,snub,jar,2,-1,430,0,2,0,vial,2,aurora,1,3,glove=1 coil=1 steady=2 bolt=3 ufo=2
+1,7,786406,Dr. Niko Sen,0,6,0,75,10,4,1,0,The_Iris,0,164,16,8,0,74,tesla,glass,1,-1,111,0,0,0,-,0,-,0,1,donut=1
+1,8,787137,Ivo Kade,1,14,1,151,4,3,2,0,The_Binary,0,243,32,14,2,34,rocket,moth,1,-1,208,0,3,0,vial,1,cavity,0,1,ball=1 ghost=1 coolant=1 clover=1 ice=1
+1,9,787868,Lumi Bell,0,23,3,293,20,9,2,0,Carillon,0,388,80,28,3,169,swarm,vial,2,-1,403,0,1,0,micro,2,plasma,0,2,missile=1 pulse=1 tooth=1 ice=1 shoe=2 star=2
+1,10,788599,Ayla Noor,4,19,2,259,7,1,5,0,Fleck,0,312,32,33,2,191,fire,vial,1,-1,404,0,0,0,glass,2,quench,0,1,ice=1 coolant=1 shoe=1 egg=1 shield=1 missile=2
+1,11,789330,PAX-9,1,41,4,635,23,4,4,0,Event_Horizon,0,864,272,40,6,229,rocket,moth,3,0,700,0,3,0,micro,2,leak,0,3,ball=3 mass=1 twin=3 star=2 wing=2 lens=2 shoe=2
+1,12,790061,Vega Rhee,3,16,2,202,7,7,3,0,Carillon,0,292,48,16,0,214,snub,vial,2,-1,349,0,1,0,glass,1,quench,0,0,coolant=1 fuse=1 pepper=3 donut=2
+1,13,790792,Sora Venn,2,15,1,166,5,7,2,0,The_Binary,0,217,48,33,0,199,tesla,micro,1,-1,296,0,0,0,glass,1,release,0,0,steady=1 pulse=1 tooth=1 star=1
+1,14,791523,Dr. Niko Sen,1,42,5,728,33,2,5,1,none,0,744,192,48,7,221,tesla,vial,3,0,542,15,0,0,moth,2,cavity,2,4,fuse=2 ice=3 clover=3 pepper=3 cavity=1 lens=3 time=3
+1,15,792254,Sora Venn,2,20,2,245,8,5,3,0,Helion,0,348,112,30,0,253,snub,micro,2,-1,419,0,0,0,vial,1,plasma,1,1,star=1 tooth=3 coolant=1 time=1 mass=2
+1,16,792985,PAX-9,4,12,1,126,4,8,4,0,Resonator,0,197,0,10,0,125,bounce,moth,1,-1,146,0,0,0,jar,1,link,0,0,twin=1 lens=1 bolt=1 link=1
+1,17,793716,Lumi Bell,2,22,2,282,8,7,3,0,Atlas,0,440,128,38,4,21,syrup,moth,2,-1,408,0,0,0,vial,1,cavity,3,1,lens=2 clover=3 missile=3
+1,18,794447,Dr. Niko Sen,5,32,3,507,14,4,7,0,The_Choir,0,486,112,38,1,570,tesla,vial,1,-1,488,0,0,0,micro,3,plasma,1,2,ice=3 pulse=2 wing=1 liner=2 missile=2 fuse=2 pepper=2
+1,19,795178,Vega Rhee,3,13,1,166,4,3,4,0,The_Binary,0,201,16,32,0,164,syrup,vial,1,-1,255,0,0,0,micro,1,plasma,1,1,ice=2 steady=1 fuse=1
+1,20,795909,Mica,0,13,1,133,12,1,2,0,Atlas,0,184,16,14,0,123,fire,jar,1,-1,214,0,0,0,glass,1,resonator,0,2,shoe=1 glove=1 egg=1 crown=1 bolt=1
+1,21,796640,Ayla Noor,5,16,2,190,7,3,6,0,Overtone,0,221,16,26,0,218,popper,moth,1,-1,326,0,0,0,glass,2,echoes,0,1,twin=1 ghost=1 lens=1 mint=1 donut=2
+1,22,797371,Ivo Kade,2,20,2,242,8,1,3,0,Ferroform,0,367,144,30,2,147,snub,moth,2,-1,349,0,1,0,vial,1,cavity,2,1,ghost=1 clover=2 coolant=3 pepper=2 twin=2
+1,23,798102,Sora Venn,3,21,2,274,8,5,4,0,Magnetar,0,323,48,31,0,319,spinner,vial,2,-1,411,0,1,0,glass,1,quench,0,1,steady=1 coolant=1 time=1 pepper=1 missile=2 fuse=2 shield=2
+1,24,798833,PAX-9,4,13,1,158,4,0,5,0,Carillon,0,240,32,21,0,194,bounce,moth,1,-1,184,0,0,0,vial,1,cavity,0,1,time=1 ball=1 fuse=1
+1,25,799564,Lumi Bell,3,11,1,127,4,3,4,0,Carillon,0,196,32,19,0,138,syrup,glass,1,-1,230,0,0,0,moth,1,echoes,2,1,donut=1 shield=1
+1,26,800295,Dr. Niko Sen,7,13,1,153,4,3,8,0,The_Choir,0,237,32,11,0,183,tesla,jar,1,-1,190,0,0,0,vial,1,aurora,0,1,shoe=1 pepper=1 glove=1
+1,27,801026,Vega Rhee,4,14,1,162,4,7,4,0,Magnetar,0,221,0,18,2,50,rail,jar,1,-1,234,0,0,0,vial,1,aurora,1,0,bolt=2 magnet=1 ufo=1 shoe=1 glove=1
+1,28,801757,Mica,2,11,1,113,4,5,2,0,Overtone,0,141,0,12,0,128,fire,vial,1,-1,158,0,0,0,moth,1,cavity,0,0,coolant=1 steady=1
+1,29,802488,Ayla Noor,6,31,3,435,14,5,8,0,The_Binary,0,594,96,54,2,272,fire,vial,2,-1,686,0,1,0,micro,2,plasma,2,2,ice=3 coolant=1 mass=2 fuse=2 shoe=2 pepper=2 steady=2
+1,30,803219,Ivo Kade,3,11,1,113,4,5,3,0,Overtone,0,166,16,11,0,124,fire,moth,1,-1,176,0,1,0,vial,1,cavity,1,0,lens=1 twin=1 ball=1
+1,31,803950,Sora Venn,4,15,1,175,5,10,4,0,Magnetar,0,251,48,20,0,196,spinner,micro,1,-1,288,0,0,0,moth,1,leak,1,0,star=2 clover=1 wing=1
+1,32,804681,PAX-9,5,22,2,276,8,3,6,0,Atlas,0,296,32,31,1,176,bounce,micro,1,-1,368,0,0,0,vial,2,plasma,1,1,time=1 shoe=1 fuse=1 ice=1 tooth=3
+2,1,901799,PAX-9,0,22,2,291,16,5,2,0,Censer,0,329,64,32,1,243,tesla,micro,2,-1,391,0,0,0,jar,1,anchor,0,2,star=2 time=1 wing=1 bolt=2 tooth=3
+2,2,902530,Ayla Noor,0,13,1,150,12,1,2,0,Hoarfrost,0,177,48,22,0,188,popper,moth,1,-1,278,0,0,0,vial,1,cavity,1,2,twin=1 ice=1 ghost=1
+2,3,903261,Ivo Kade,0,23,2,303,16,5,2,0,Bastion,0,406,96,31,3,71,rocket,glass,2,-1,471,0,1,0,vial,1,quench,1,2,donut=3 mint=1 crown=3 steady=1
+2,4,903992,Sora Venn,0,18,2,204,15,4,2,0,Resonator,0,346,64,16,0,215,tesla,jar,2,-1,308,0,0,0,micro,1,anchor,0,2,shoe=2 coil=1 star=2 wing=2
+2,5,904723,Sora Venn,2,18,2,203,7,1,3,0,Corona,0,234,16,26,0,241,snub,moth,1,-1,372,0,1,0,glass,2,echoes,0,1,twin=1 time=1 clover=3 shoe=1 echoes=1 donut=2
+2,6,905454,Ayla Noor,2,14,1,145,4,5,2,0,Magnetar,0,218,16,24,0,166,popper,moth,1,-1,315,0,0,0,micro,1,leak,0,0,shoe=1 lens=1 leak=1 twin=1
+2,7,906185,Dr. Niko Sen,0,11,1,119,12,1,2,0,Carillon,0,201,0,10,0,117,tesla,micro,1,-1,155,0,0,0,moth,1,leak,1,2,mass=1 lens=1 time=1
+2,8,906916,Lumi Bell,0,15,1,156,13,2,2,0,Magnetar,0,212,16,20,2,73,popper,moth,1,-1,238,0,0,0,jar,1,link,0,2,twin=1 ball=1 bolt=1 clover=1
+2,9,907647,PAX-9,2,15,1,166,5,0,3,0,Magnetar,0,165,0,17,0,207,bounce,micro,1,-1,247,0,1,0,moth,1,leak,2,1,tooth=1 ghost=1 twin=1 wing=1
+2,10,908378,Sora Venn,3,22,2,256,8,1,4,0,The_Binary,0,349,96,30,0,259,swarm,moth,1,-1,327,0,0,0,vial,1,cavity,1,1,twin=2 ball=1 clover=1 pepper=2 steady=2
+2,11,909109,Ivo Kade,2,11,1,120,4,9,2,0,Helion,0,191,32,11,0,148,rocket,micro,1,-1,193,0,1,0,glass,1,release,0,0,wing=1 mass=1 shoe=1
+2,12,909840,Ayla Noor,2,13,1,137,4,9,2,0,Carillon,0,186,16,23,1,101,popper,glass,1,-1,292,0,0,0,micro,1,release,0,0,egg=1 shield=1 tooth=1 mass=1
+2,13,910571,Dr. Niko Sen,2,14,1,158,4,5,2,0,Magnetar,0,222,32,24,0,162,spinner,micro,1,-1,220,0,0,0,moth,1,leak,1,0,time=1 tooth=3 star=1
+2,14,911302,Lumi Bell,2,14,1,143,4,6,2,0,Magnetar,0,212,0,21,2,31,popper,moth,1,-1,232,0,1,0,jar,1,link,0,0,ball=1 shoe=1 clover=2
+2,15,912033,PAX-9,3,15,2,166,7,7,3,0,Corona,0,205,0,20,0,201,bounce,glass,1,-1,253,0,1,0,micro,2,release,1,0,shield=1 crown=2 release=1
+2,16,912764,Sora Venn,4,26,3,299,13,2,5,0,Bastion,0,439,96,42,2,121,snub,jar,2,-1,450,0,1,0,micro,2,anchor,0,1,bolt=3 star=1 shoe=2 time=2 mass=3 ufo=2
+2,17,913495,Ivo Kade,2,6,0,67,2,1,3,0,The_Iris,0,133,0,8,0,56,scatter,glass,1,-1,136,0,0,0,-,0,-,0,1,donut=2 shield=1
+2,18,914226,Ayla Noor,2,15,1,152,5,4,3,0,The_Choir,0,208,16,17,0,160,fire,glass,1,-1,290,0,0,0,micro,1,release,0,1,mint=1 time=1 shield=1 steady=1
+2,19,914957,Dr. Niko Sen,2,13,1,172,4,9,2,0,Bastion,0,261,48,9,0,204,rocket,vial,1,-1,221,0,0,0,glass,1,quench,0,0,coolant=3 shoe=2
+2,20,915688,Lumi Bell,2,15,1,165,5,1,3,0,The_Choir,0,198,0,27,0,204,syrup,vial,1,-1,225,0,0,0,jar,1,aurora,1,1,coolant=1 aurora=1 ufo=1
+2,21,916419,PAX-9,3,23,3,277,12,11,4,0,Carillon,0,360,96,28,1,286,bounce,micro,3,-1,412,0,0,0,jar,1,anchor,2,1,mass=1 shoe=1 magnet=2 liner=3 star=2 bolt=2
+2,22,917150,Sora Venn,5,13,1,138,4,1,6,0,Atlas,0,224,0,17,1,106,spinner,glass,1,-1,289,0,1,0,vial,1,quench,0,1,shoe=1 donut=2
+2,23,917881,Ivo Kade,3,11,1,133,4,5,3,0,Overtone,0,241,64,15,1,100,scatter,glass,1,-1,226,0,0,0,vial,1,quench,2,0,egg=2
+2,24,918612,Ayla Noor,3,15,1,163,5,1,4,0,The_Binary,0,278,48,25,1,136,rail,glass,1,-1,358,0,1,0,micro,1,release,0,1,mint=1 tooth=1 donut=1 wing=1
+2,25,919343,Dr. Niko Sen,2,10,1,125,4,3,3,0,Censer,0,200,16,10,0,150,tesla,glass,1,-1,184,0,0,0,micro,1,release,0,1,shield=1 crown=1
+2,26,920074,Lumi Bell,3,14,1,163,4,5,3,0,Magnetar,0,196,0,24,0,174,syrup,moth,1,-1,253,0,0,0,glass,1,echoes,1,0,twin=1 egg=1 ghost=1
+2,27,920805,PAX-9,4,14,1,174,4,3,5,0,Atlas,0,175,16,19,0,218,bounce,micro,1,-1,231,0,0,0,jar,1,anchor,0,1,star=1 tooth=1 pulse=1 time=1 anchor=1
+2,28,921536,Sora Venn,6,23,2,309,8,2,7,0,Magnetar,0,414,112,31,2,217,swarm,glass,2,-1,454,0,1,0,jar,1,resonator,0,1,egg=3 crown=2 coil=1 time=1 donut=2
+2,29,922267,Ivo Kade,3,14,1,160,4,1,4,0,Magnetar,0,197,16,11,0,186,scatter,jar,1,-1,276,0,0,0,glass,1,resonator,1,1,magnet=3 time=1
+2,30,922998,Ayla Noor,4,11,1,127,4,5,4,0,Hoarfrost,0,162,16,23,0,167,popper,jar,1,-1,196,0,0,0,micro,1,anchor,0,0,ufo=2
+2,31,923729,Dr. Niko Sen,3,12,1,139,4,7,3,0,Fallout,0,170,0,14,1,28,tesla,glass,1,-1,189,0,0,0,vial,1,quench,0,0,donut=2 fuse=2
+2,32,924460,Lumi Bell,3,20,2,235,8,5,4,0,Carillon,0,335,64,16,0,283,scatter,moth,1,-1,317,0,1,0,vial,2,cavity,1,1,clover=3 pepper=1 cavity=1 steady=1 twin=2
+3,1,163125,Ivo Kade,0,19,2,222,15,4,2,0,Ferroform,0,357,112,21,3,25,rocket,glass,1,-1,406,0,1,0,moth,2,echoes,0,2,shoe=1 crown=3 shield=1 donut=1 mint=1
+3,2,163856,Sora Venn,0,19,2,231,15,4,2,0,Overtone,0,363,96,33,0,249,spinner,micro,2,-1,460,0,0,0,glass,1,release,0,2,time=1 star=1 wing=1 crown=1 pulse=1 liner=2
+3,3,164587,PAX-9,0,11,1,121,12,1,2,0,Carillon,0,230,48,16,1,101,bounce,jar,1,-1,176,0,0,0,glass,1,resonator,0,2,time=1 donut=1
+3,4,165318,Ayla Noor,0,10,1,112,12,1,2,0,Overtone,0,181,0,12,0,115,bounce,micro,1,-1,194,0,0,0,moth,1,leak,0,2,pulse=1 mass=1 star=2 twin=1
+3,5,166049,PAX-9,2,12,1,133,4,5,2,0,Carillon,0,182,0,14,0,127,bounce,moth,1,-1,181,0,0,0,jar,1,link,0,0,lens=2 ghost=1
+3,6,166780,Ayla Noor,2,11,1,115,4,5,2,0,Resonator,0,178,16,14,0,116,rail,vial,1,-1,213,0,0,0,moth,1,cavity,0,0,coolant=1 pepper=1 fuse=1
+3,7,167511,PAX-9,2,22,2,266,8,3,3,0,Magnetar,0,336,48,27,2,127,bounce,jar,1,-1,365,0,0,0,micro,1,anchor,1,1,magnet=1 bolt=3 wing=1 coil=1 glove=2 tooth=2
+3,8,168242,Sora Venn,2,16,2,182,7,1,3,0,Corona,0,262,64,31,0,205,tesla,glass,1,-1,340,0,0,0,vial,1,quench,1,1,donut=2 time=1 shoe=1
+3,9,168973,Ivo Kade,2,13,1,139,4,8,2,0,The_Binary,0,226,48,12,0,148,rocket,glass,1,-1,249,0,0,0,micro,1,release,0,0,mint=2 crown=1 shield=1
+3,10,169704,Ayla Noor,2,13,1,148,4,9,2,0,Carillon,0,265,48,24,2,26,rail,jar,1,-1,232,0,1,0,micro,1,anchor,0,0,magnet=1 ufo=1
+3,11,170435,Dr. Niko Sen,0,13,1,133,12,1,2,0,The_Binary,0,183,16,17,0,146,tesla,jar,1,-1,158,0,0,0,moth,1,link,1,2,coil=2 bolt=2 link=1
+3,12,171166,Lumi Bell,0,17,2,182,15,4,2,0,Anvil,0,212,32,24,0,210,syrup,jar,1,-1,277,0,0,0,glass,2,resonator,2,2,shoe=1 glove=1 magnet=1 donut=1 liner=1 egg=2
+3,13,171897,PAX-9,3,15,1,163,5,0,4,0,Magnetar,0,212,16,22,0,169,tesla,moth,1,-1,239,0,1,0,vial,1,cavity,1,1,liner=1 ghost=1 clover=1
+3,14,172628,Sora Venn,3,15,2,153,7,0,4,0,Carillon,0,265,32,28,0,152,tesla,vial,2,-1,268,0,0,0,glass,1,quench,0,1,missile=1 shoe=1 liner=1 mint=2
+3,15,173359,Ivo Kade,2,42,5,681,33,6,6,1,none,0,638,240,63,6,300,fire,vial,3,0,609,42,1,0,jar,2,aurora,2,4,shoe=1 pepper=3 ufo=3 missile=3 ice=3 time=2 glove=3
+3,16,174090,Lumi Bell,2,21,2,296,8,2,3,0,The_Binary,0,354,144,36,0,318,syrup,jar,1,-1,328,0,1,0,micro,2,anchor,1,1,ufo=3 coil=1 star=1 bolt=3 mass=1
+3,17,174821,Dr. Niko Sen,2,26,3,374,13,4,3,0,Censer,0,487,128,20,4,71,rocket,micro,2,-1,441,0,0,0,jar,2,anchor,1,1,pulse=2 mass=1 star=1 wing=3 steady=2 glove=2 tooth=2
+3,18,175552,Vega Rhee,0,13,1,169,12,1,2,0,Magnetar,0,227,96,12,0,230,rail,vial,1,-1,270,0,0,0,glass,1,quench,0,2,pepper=1 ice=1 shoe=1
+3,19,176283,Mica,0,9,1,98,11,0,2,0,Carillon,0,160,16,9,0,98,disc,vial,1,-1,153,0,0,0,moth,1,cavity,1,2,missile=1 ice=1 fuse=1
+3,20,177014,Ayla Noor,2,40,4,616,23,2,5,0,Event_Horizon,0,583,128,39,5,214,bounce,vial,2,0,625,0,0,0,jar,3,aurora,2,3,missile=3 fuse=1 glove=3 pepper=3 magnet=2 aurora=1 ufo=2
+3,21,177745,Ivo Kade,6,17,2,185,7,1,8,0,Censer,0,282,32,11,1,168,rocket,jar,2,-1,247,0,1,0,vial,1,aurora,1,2,time=1 ufo=1 aurora=1 magnet=1 fuse=2
+3,22,178476,Sora Venn,4,14,1,143,4,4,4,0,Magnetar,0,189,0,15,0,167,spinner,jar,1,-1,207,0,1,0,vial,1,aurora,0,0,coil=1 pepper=2
+3,23,179207,PAX-9,4,18,2,190,7,7,4,0,Censer,0,288,48,15,1,171,rocket,jar,1,-1,259,0,0,0,micro,1,anchor,1,0,bolt=2 steady=1 glove=2
+3,24,179938,Lumi Bell,3,13,1,133,4,6,3,0,The_Choir,0,266,64,24,0,129,popper,micro,1,-1,247,0,1,0,glass,1,release,1,0,wing=2 star=1 release=1
+3,25,180669,Dr. Niko Sen,3,7,0,73,2,6,3,0,The_Iris,0,143,0,11,0,70,tesla,glass,1,-1,100,0,0,0,-,0,-,1,0,shoe=1
+3,26,181400,Vega Rhee,2,6,0,78,2,3,2,0,The_Iris,0,135,0,11,0,71,rail,glass,1,-1,147,0,0,0,-,0,-,1,0,shoe=1
+3,27,182131,Mica,2,11,1,125,4,4,2,0,Overtone,0,174,0,11,0,135,popper,vial,1,-1,164,0,0,0,glass,1,quench,0,0,pepper=1 ice=1
+3,28,182862,Ayla Noor,5,15,1,174,5,2,6,0,The_Binary,0,188,16,42,1,172,bounce,moth,1,-1,264,0,1,0,micro,1,leak,1,1,lens=1 ghost=2 pulse=1 ball=1
+3,29,183593,Ivo Kade,8,22,2,269,8,9,8,0,Magnetar,0,429,128,31,0,290,scatter,moth,2,-1,403,0,1,0,jar,1,link,1,0,ghost=2 lens=1 magnet=3 ufo=2 link=1
+3,30,184324,Sora Venn,4,23,2,309,8,0,5,0,The_Binary,0,348,48,48,0,325,spinner,moth,1,-1,469,0,1,0,jar,2,link,1,1,shoe=1 ufo=1 ghost=1 link=1 twin=2 glove=2 steady=2
+3,31,185055,PAX-9,4,32,3,441,14,4,6,0,The_Choir,0,498,128,42,2,335,tesla,moth,2,-1,520,0,3,0,micro,2,leak,0,2,ghost=1 mass=2 ball=3 liner=2 wing=3 lens=2 clover=2
+3,32,185786,Lumi Bell,3,15,1,197,5,3,4,0,Atlas,0,248,32,14,2,131,scatter,micro,1,-1,308,0,1,0,moth,1,leak,1,1,wing=2 lens=1 ball=1 pulse=1
+4,1,282904,Ayla Noor,0,12,1,135,12,1,2,0,Planetoid,0,194,48,26,0,131,fire,moth,1,-1,220,0,0,0,glass,1,echoes,0,2,clover=1 twin=2 ball=1
+4,2,283635,Ivo Kade,0,15,1,194,13,2,2,0,The_Binary,0,289,96,21,1,165,snub,vial,1,-1,290,0,1,0,micro,1,plasma,0,2,ice=2 fuse=2 coolant=1
+4,3,284366,Sora Venn,0,14,1,155,12,1,2,0,The_Binary,0,245,16,26,2,40,spinner,jar,1,-1,247,0,0,0,glass,1,resonator,0,2,magnet=1 coil=1 time=1 steady=1 glove=1
+4,4,285097,PAX-9,0,13,1,128,12,1,2,0,The_Binary,0,186,32,15,0,151,bounce,moth,1,-1,180,0,0,0,jar,1,link,0,2,twin=2 link=1
+4,5,285828,Ayla Noor,2,6,0,65,2,3,2,0,The_Iris,0,133,0,12,0,56,fire,glass,1,-1,128,0,1,0,-,0,-,0,0,mint=1 shield=1
+4,6,286559,Ivo Kade,2,22,2,262,8,0,3,0,Anvil,0,340,64,26,0,305,fire,jar,2,-1,365,0,1,0,glass,1,resonator,1,1,ufo=1 donut=1 shoe=1 magnet=2
+4,7,287290,Ivo Kade,3,14,1,169,4,4,3,0,Censer,0,296,64,18,2,73,scatter,jar,1,-1,237,0,0,0,micro,1,anchor,0,0,liner=1 star=2 wing=1 magnet=1
+4,8,288021,PAX-9,2,17,2,199,7,8,2,0,Corona,0,307,16,20,2,109,bounce,glass,1,-1,284,0,0,0,jar,2,resonator,2,0,crown=2 bolt=1 mint=1
+4,9,288752,Sora Venn,2,15,1,161,5,6,2,0,The_Binary,0,203,16,32,1,149,spinner,micro,1,-1,261,0,0,0,jar,1,anchor,0,0,star=2 wing=2
+4,10,289483,Ivo Kade,3,9,1,96,3,7,3,0,Overtone,0,157,0,8,0,101,fire,micro,1,-1,146,0,0,0,jar,1,anchor,0,0,wing=1 pulse=1 anchor=1
+4,11,290214,Ayla Noor,2,15,1,151,5,8,2,0,The_Binary,0,255,32,24,0,153,fire,vial,1,-1,254,0,0,0,micro,1,plasma,0,0,time=1 pulse=1 missile=1 pepper=1
+4,12,290945,Dr. Niko Sen,0,22,2,285,16,5,2,0,Resonator,0,288,80,26,2,187,spinner,vial,2,-1,276,0,0,0,jar,1,aurora,0,2,ice=3 coolant=1 missile=2 coil=1 aurora=1
+4,13,291676,Lumi Bell,0,21,2,255,16,5,2,0,Planetoid,0,284,32,21,0,263,swarm,vial,2,-1,323,0,0,0,glass,1,quench,0,2,missile=1 coolant=3 pepper=1 donut=1 steady=2
+4,14,292407,PAX-9,2,20,2,247,8,6,3,0,Carillon,0,278,32,29,3,74,tesla,glass,1,-1,371,0,0,0,jar,2,resonator,1,1,shoe=3 mint=1 donut=1 shield=2 steady=2
+4,15,293138,Sora Venn,2,13,1,137,4,0,3,0,Hoarfrost,0,235,32,29,0,155,spinner,jar,1,-1,219,0,0,0,micro,1,anchor,1,1,liner=1 star=1
+4,16,293869,Ivo Kade,3,22,2,316,8,7,4,0,Censer,0,440,112,38,3,136,rocket,moth,1,-1,380,0,2,0,jar,2,link,0,1,twin=3 lens=1 magnet=1 coil=1 clover=2
+4,17,294600,Ayla Noor,2,13,1,137,4,2,3,0,The_Binary,0,185,0,31,0,141,popper,jar,1,-1,223,0,0,0,vial,1,aurora,1,1,ufo=2 bolt=1 glove=1
+4,18,295331,Dr. Niko Sen,2,17,2,178,7,2,3,0,Overtone,0,296,64,19,2,66,tesla,glass,2,-1,256,0,0,0,moth,1,echoes,0,1,time=1 crown=1 mint=3 clover=1 shield=1 twin=2
+4,19,296062,Lumi Bell,2,14,1,172,4,9,2,0,The_Binary,0,230,16,32,1,181,syrup,vial,1,-1,232,0,1,0,micro,1,plasma,0,0,ice=1 shoe=1 liner=1 star=1
+4,20,296793,PAX-9,3,21,2,275,8,6,4,0,Atlas,0,348,96,23,0,295,rocket,moth,2,-1,375,0,1,0,vial,1,cavity,1,1,clover=2 ice=1 lens=3 pepper=2 fuse=2 ghost=2
+4,21,297524,Sora Venn,3,21,2,272,8,0,4,0,Resonator,0,399,80,25,2,203,swarm,jar,2,-1,355,0,1,0,moth,1,link,1,1,coil=3 magnet=2
+4,22,298255,Ivo Kade,4,23,2,312,8,3,5,0,Magnetar,0,377,80,28,0,358,fire,vial,1,-1,464,0,1,0,micro,2,plasma,0,1,ice=3 coolant=1 tooth=1 mass=1 shoe=2
+4,23,298986,Ayla Noor,3,40,4,686,23,0,6,0,Event_Horizon,0,679,208,47,1,713,fire,jar,2,0,716,0,4,0,vial,3,aurora,1,3,ufo=1 ice=2 pepper=3 coil=3 coolant=2 aurora=1 glove=2
+4,24,299717,Dr. Niko Sen,3,15,2,164,7,1,4,0,Corona,0,283,64,13,0,194,rocket,micro,2,-1,233,0,1,0,glass,1,release,0,1,star=1 donut=2 crown=2
+4,25,300448,Ivo Kade,5,27,3,346,13,4,7,0,Resonator,0,389,112,40,0,404,snub,moth,3,-1,496,0,0,0,micro,1,leak,2,2,clover=3 leak=1 shoe=1 pulse=3 lens=2 tooth=2 twin=3
+4,26,301179,Lumi Bell,2,15,1,173,5,4,3,0,The_Binary,0,222,48,29,0,202,popper,glass,1,-1,305,0,0,0,vial,1,quench,1,1,shield=2 donut=1 crown=1 missile=1
+4,27,301910,Ayla Noor,6,16,2,168,7,0,7,0,Carillon,0,263,0,19,1,123,bounce,micro,1,-1,307,0,0,0,jar,2,anchor,0,1,mass=2 star=1 shoe=1 ufo=2
+4,28,302641,PAX-9,4,23,3,303,12,1,6,0,Resonator,0,358,96,28,0,359,disc,micro,2,-1,402,0,2,0,jar,2,anchor,0,2,pulse=1 mass=3 tooth=1 coil=3 star=2
+4,29,303372,Vega Rhee,0,16,2,186,15,4,2,0,Bastion,0,209,32,19,0,241,rail,vial,1,-1,288,0,0,0,moth,2,cavity,1,2,fuse=1 liner=1 missile=1 ice=1 cavity=1 shoe=1
+4,30,304103,Sora Venn,4,13,1,156,4,4,4,0,Atlas,0,212,16,20,0,154,spinner,jar,1,-1,209,0,0,0,moth,1,link,1,0,coil=2 clover=1
+4,31,304834,Dr. Niko Sen,4,10,1,116,4,5,4,0,Carillon,0,169,16,14,0,117,tesla,micro,1,-1,138,0,0,0,jar,1,anchor,1,0,star=1 coil=1
+4,32,305565,Ivo Kade,7,13,1,141,4,3,8,0,Corona,0,229,48,9,0,157,rocket,glass,1,-1,214,0,0,0,jar,1,resonator,1,1,donut=1 resonator=1 glove=1
+5,1,402683,PAX-9,0,34,4,489,29,0,4,0,Overtone,0,509,80,22,4,225,rocket,jar,3,0,511,0,0,0,vial,2,aurora,2,4,bolt=3 glove=3 pepper=1 ice=2 ufo=3 aurora=1 coolant=2
+5,2,403414,Ayla Noor,0,7,0,97,10,4,1,0,The_Iris,0,164,32,15,0,101,popper,glass,1,-1,201,0,0,0,-,0,-,1,1,shoe=1 crown=1
+5,3,404145,Sora Venn,0,14,1,174,12,1,2,0,Magnetar,0,295,80,27,1,148,spinner,micro,1,-1,306,0,0,0,moth,1,leak,1,2,shoe=1 clover=1 time=1
+5,4,404876,Vega Rhee,0,14,1,138,12,1,2,0,The_Binary,0,220,0,21,2,52,snub,jar,1,-1,212,0,0,0,glass,1,resonator,0,2,time=1 magnet=1 bolt=1 resonator=1 donut=1
+5,5,405607,Ivo Kade,0,22,2,327,16,5,2,0,The_Binary,0,287,112,32,0,366,fire,micro,1,-1,402,0,2,0,moth,2,leak,0,2,pulse=1 wing=1 leak=1 clover=1 ball=3 ghost=2 twin=2
+5,6,406338,Ayla Noor,1,10,1,121,4,3,2,0,Helion,0,184,16,26,1,79,rail,vial,1,-1,241,0,1,0,glass,1,quench,0,1,ice=2 egg=1 mint=1
+5,7,407069,Dr. Niko Sen,0,19,2,241,15,4,2,0,Anvil,0,391,112,34,3,77,tesla,moth,1,-1,300,0,0,0,glass,1,echoes,1,2,twin=2 ghost=1 shield=1 crown=1 clover=2 egg=2
+5,8,407800,Ivo Kade,2,12,1,145,4,9,2,0,Corona,0,169,0,13,0,136,rocket,jar,1,-1,220,0,0,0,moth,1,link,0,0,bolt=1 glove=1 time=1 liner=1
+5,9,408531,Lumi Bell,0,16,2,198,15,4,2,0,Hoarfrost,0,208,32,24,0,208,syrup,glass,1,-1,315,0,0,0,moth,2,echoes,3,2,egg=1 twin=1 steady=1 mint=1
+5,10,409262,Ayla Noor,2,30,3,420,14,7,3,0,Magnetar,0,417,160,39,0,457,bounce,vial,2,-1,539,0,3,0,moth,2,cavity,0,1,pepper=2 ice=3 clover=1 ball=3 fuse=2 twin=2 shoe=2
+5,11,409993,PAX-9,4,12,1,137,4,4,4,0,Carillon,0,163,0,20,1,70,rocket,glass,1,-1,195,0,0,0,micro,1,release,0,0,mint=2 pulse=1 mass=1
+5,12,410724,Vega Rhee,2,13,1,149,4,5,2,0,Censer,0,256,16,21,1,105,rail,glass,1,-1,249,0,0,0,jar,1,resonator,0,0,mint=1 donut=1 shoe=1 liner=1
+5,13,411455,Sora Venn,2,6,0,75,2,3,2,0,The_Iris,0,147,0,10,0,68,spinner,micro,1,-1,132,0,0,0,-,0,-,1,0,tooth=1 wing=1 star=1
+5,14,412186,Dr. Niko Sen,2,7,0,86,2,6,2,0,The_Iris,0,130,0,13,1,20,tesla,moth,1,-1,103,0,0,0,-,0,-,1,0,steady=1 lens=1
+5,15,412917,Ivo Kade,2,14,1,138,4,3,3,0,The_Choir,0,202,32,12,0,135,scatter,jar,1,-1,221,0,0,0,micro,1,anchor,1,1,liner=1 coil=1 star=1 magnet=1
+5,16,413648,Lumi Bell,2,11,1,119,4,8,2,0,Corona,0,171,16,22,0,143,popper,micro,1,-1,192,0,1,0,vial,1,plasma,0,0,pulse=1 pepper=2
+5,17,414379,Ayla Noor,3,13,1,147,4,3,4,0,Atlas,0,271,32,24,1,127,rail,glass,1,-1,328,0,0,0,micro,1,release,0,1,egg=1 time=1 mint=1
+5,18,415110,PAX-9,4,22,2,269,8,0,5,0,Atlas,0,389,48,14,3,108,rocket,jar,2,-1,344,0,2,0,moth,1,link,0,1,time=1 lens=1 link=1 clover=1 ghost=2 steady=2 coil=2
+5,19,415841,Vega Rhee,2,12,1,158,4,9,2,0,Bastion,0,211,80,21,0,183,scatter,micro,1,-1,256,0,1,0,vial,1,plasma,0,0,pulse=1 wing=1 tooth=1 star=1
+5,20,416572,Sora Venn,2,15,2,168,7,0,3,0,Carillon,0,355,64,23,1,125,tesla,micro,1,-1,298,0,1,0,jar,2,anchor,1,1,steady=1 anchor=1 star=1 glove=2
+5,21,417303,Dr. Niko Sen,2,10,1,106,4,0,3,0,Carillon,0,187,32,5,0,124,rocket,moth,1,-1,135,0,1,0,jar,1,link,0,1,ball=1 steady=1
+5,22,418034,Ivo Kade,3,5,0,57,2,5,3,0,Glimmer,0,129,0,7,0,45,scatter,vial,1,-1,92,0,0,0,-,0,-,0,0,pepper=1
+5,23,418765,Lumi Bell,2,13,1,150,4,2,3,0,Orbiter,0,183,16,16,0,171,popper,moth,1,-1,241,0,1,0,glass,1,echoes,0,1,clover=2 liner=1 donut=1
+5,24,419496,Ayla Noor,4,14,1,160,4,7,4,0,Magnetar,0,207,16,25,2,65,popper,micro,1,-1,318,0,0,0,glass,1,release,0,0,wing=1 pulse=1 star=1 egg=1 donut=1
+5,25,420227,PAX-9,5,29,3,420,13,1,7,0,Carillon,0,473,96,38,3,224,disc,vial,2,-1,449,0,2,0,jar,2,aurora,0,2,liner=1 steady=1 glove=3 ice=1 ufo=3 coil=2 shoe=2
+5,26,420958,Vega Rhee,2,13,1,129,4,3,3,0,Bastion,0,217,48,18,0,140,rail,moth,1,-1,214,0,0,0,glass,1,echoes,0,1,clover=2 shield=1 twin=1
+5,27,421689,Sora Venn,3,16,2,202,7,7,3,0,Censer,0,337,16,12,2,126,snub,vial,2,-1,265,0,0,0,jar,1,aurora,0,0,fuse=1 pepper=2 coil=1 bolt=2
+5,28,422420,Dr. Niko Sen,3,18,2,213,7,7,3,0,Resonator,0,218,16,14,0,239,swarm,vial,1,-1,221,0,1,0,glass,2,quench,2,0,pepper=1 egg=1 steady=1 missile=2 quench=1 fuse=2
+5,29,423151,Ivo Kade,3,12,1,151,4,1,4,0,Censer,0,156,0,12,0,162,rocket,moth,1,-1,225,0,0,0,vial,1,cavity,1,1,clover=2 lens=1 ice=1
+5,30,423882,Lumi Bell,3,16,2,187,7,1,4,0,Bastion,0,284,48,25,2,62,popper,jar,2,-1,260,0,1,0,micro,1,anchor,0,1,coil=3 wing=1
+5,31,424613,Ayla Noor,4,11,1,119,4,11,4,0,Overtone,0,183,16,13,0,133,bounce,moth,1,-1,192,0,0,0,vial,1,cavity,0,0,twin=2
+5,32,425344,PAX-9,7,17,2,221,7,3,8,0,Resonator,0,265,16,23,0,269,rocket,micro,2,-1,302,0,2,0,moth,1,leak,0,1,shoe=1 steady=1 twin=1 time=1
+6,1,522462,Sora Venn,0,10,1,123,12,1,2,0,Bastion,0,237,48,28,0,145,spinner,glass,1,-1,204,0,0,0,jar,1,resonator,1,2,egg=1 donut=2
+6,2,523193,PAX-9,0,16,2,198,15,4,2,0,Overtone,0,244,64,9,0,239,rocket,vial,1,-1,282,0,0,0,moth,2,cavity,0,2,missile=1 ice=2 coolant=3 clover=2
+6,3,523924,Ayla Noor,0,23,2,306,16,5,2,0,The_Binary,0,340,112,36,2,206,rail,jar,2,-1,479,0,0,0,micro,1,anchor,1,2,magnet=1 anchor=1 mass=1 bolt=3 ufo=2 star=2 tooth=2
+6,4,524655,Ivo Kade,0,23,2,283,16,5,2,0,Magnetar,0,421,160,24,0,296,fire,micro,2,-1,421,0,0,0,jar,1,anchor,0,2,wing=2 tooth=3 bolt=1 time=2 ufo=2
+6,5,525386,Ayla Noor,2,14,1,143,4,9,2,0,Atlas,0,284,64,26,1,104,popper,glass,1,-1,300,0,0,0,moth,1,echoes,1,0,shield=1 egg=2 twin=1
+6,6,526117,Ivo Kade,2,13,1,149,4,9,2,0,Carillon,0,193,16,17,2,36,scatter,vial,1,-1,234,0,0,0,glass,1,quench,1,0,pepper=1 shield=1 mint=1 crown=1 quench=1
+6,7,526848,Ayla Noor,2,7,0,80,2,1,3,0,The_Iris,0,131,0,13,0,75,popper,micro,1,-1,155,0,0,0,-,0,-,1,1,tooth=1
+6,8,527579,Dr. Niko Sen,0,15,2,152,15,4,2,0,Dipole,0,257,0,25,1,129,spinner,jar,2,-1,177,0,0,0,moth,1,link,1,2,coil=1 magnet=1 shoe=1
+6,9,528310,Lumi Bell,0,23,2,296,16,5,2,0,Magnetar,0,393,144,26,1,282,swarm,vial,1,-1,387,0,2,0,moth,1,cavity,1,2,time=1 ice=1 missile=3 steady=2 pepper=2
+6,10,529041,PAX-9,2,13,1,143,4,8,2,0,The_Choir,0,216,32,15,0,165,bounce,moth,1,-1,202,0,0,0,vial,1,cavity,0,0,ghost=1 lens=1 fuse=1
+6,11,529772,Sora Venn,2,13,1,134,4,5,2,0,The_Choir,0,247,0,18,1,98,spinner,micro,1,-1,243,0,0,0,jar,1,anchor,1,0,pulse=1 coil=1 magnet=1
+6,12,530503,Ivo Kade,2,10,1,118,4,3,3,0,Overtone,0,197,32,11,1,66,scatter,moth,1,-1,182,0,0,0,glass,1,echoes,0,1,twin=1 clover=1
+6,13,531234,Ayla Noor,3,25,3,341,13,6,4,0,Carillon,0,432,128,45,2,239,popper,glass,2,-1,593,0,0,0,jar,1,resonator,3,1,donut=1 magnet=2 glove=1 ufo=2 time=2 shield=2 steady=2
+6,14,531965,Dr. Niko Sen,2,7,0,78,2,6,2,0,The_Iris,0,207,16,13,0,71,tesla,glass,1,-1,117,0,0,0,-,0,-,1,0,liner=1
+6,15,532696,Lumi Bell,2,12,1,145,4,9,2,0,Fleck,0,189,32,13,0,156,swarm,glass,1,-1,219,0,0,0,micro,1,release,0,0,mint=1 crown=1 donut=1 pulse=1
+6,16,533427,PAX-9,2,15,1,193,5,3,3,0,Atlas,0,259,48,18,1,189,bounce,jar,1,-1,232,0,0,0,vial,1,aurora,0,1,magnet=1 ufo=1 coolant=1 ice=1
+6,17,534158,Sora Venn,2,41,4,666,23,10,4,0,Event_Horizon,0,732,192,42,4,397,tesla,vial,3,0,784,0,1,0,micro,2,plasma,2,2,ice=1 coolant=3 star=3 shoe=2 steady=2 fuse=2 time=2
+6,18,534889,Dr. Niko Sen,2,19,2,200,7,3,3,0,Carillon,0,323,32,28,2,66,tesla,micro,2,-1,277,0,0,0,moth,1,leak,0,1,tooth=3 pulse=1 ball=2
+6,19,535620,Ivo Kade,3,7,0,82,2,5,3,0,Splitter,0,115,0,10,0,82,snub,glass,1,-1,134,0,1,0,-,0,-,0,0,shield=1
+6,20,536351,Lumi Bell,2,13,1,167,4,3,3,0,Carillon,0,152,0,17,0,190,scatter,jar,1,-1,217,0,0,0,vial,1,aurora,0,1,ufo=1 fuse=1 coolant=1
+6,21,537082,Ayla Noor,4,13,1,154,4,10,4,0,The_Binary,0,189,16,32,0,190,popper,vial,1,-1,279,0,1,0,micro,1,plasma,1,0,ice=2 coolant=1 pulse=1
+6,22,537813,PAX-9,3,10,1,122,4,7,3,0,Resonator,0,194,32,16,0,117,bounce,glass,1,-1,171,0,0,0,jar,1,resonator,1,0,mint=1 steady=1 crown=1
+6,23,538544,Vega Rhee,0,6,0,65,10,4,1,0,Ray,0,142,16,3,0,63,scatter,jar,1,-1,108,0,1,0,-,0,-,0,1,steady=1
+6,24,539275,Sora Venn,4,23,2,322,8,1,6,0,Magnetar,0,438,96,35,2,147,spinner,vial,2,-1,439,0,0,0,micro,1,plasma,1,2,missile=2 fuse=1 ice=3 shoe=1 wing=2 coolant=2
+6,25,540006,Dr. Niko Sen,3,15,1,178,5,0,4,0,The_Binary,0,254,32,16,1,141,tesla,jar,1,-1,197,0,0,0,vial,1,aurora,0,1,magnet=1 ufo=1 coolant=2
+6,26,540737,Ivo Kade,3,12,1,120,4,1,4,0,Corona,0,185,32,13,0,130,scatter,moth,1,-1,198,0,0,0,vial,1,cavity,1,1,lens=1 coolant=1 shoe=1
+6,27,541468,Lumi Bell,3,19,2,221,7,2,4,0,Orbiter,0,342,48,26,0,225,scatter,moth,2,-1,355,0,0,0,micro,1,leak,0,1,ghost=1 twin=1 clover=1 star=2
+6,28,542199,Ayla Noor,4,3,0,45,1,11,4,0,Splitter,0,115,0,7,0,49,popper,vial,1,-1,76,0,0,0,-,0,-,0,0,
+6,29,542930,PAX-9,3,12,1,124,4,3,4,0,Overtone,0,205,16,12,1,95,bounce,moth,1,-1,184,0,1,0,jar,1,link,1,1,lens=2 link=1
+6,30,543661,Vega Rhee,1,8,1,89,3,2,2,0,Resonator,0,131,0,4,0,104,rail,glass,1,-1,166,0,0,0,jar,1,resonator,1,1,time=1 crown=1 mint=1
+6,31,544392,Sora Venn,6,27,3,353,13,2,8,0,Resonator,0,512,112,51,4,52,spinner,jar,2,-1,477,0,0,0,moth,2,link,1,2,magnet=3 clover=3 glove=2 twin=3 ufo=2
+6,32,545123,Dr. Niko Sen,4,12,1,136,4,4,4,0,Carillon,0,227,16,13,1,116,tesla,jar,1,-1,169,0,0,0,glass,1,resonator,0,0,bolt=1
+7,1,642241,Ivo Kade,0,4,0,49,9,3,1,0,Splitter,0,100,0,5,0,36,snub,glass,1,-1,79,0,0,0,-,0,-,0,1,mint=1
+7,2,642972,Sora Venn,0,21,2,279,16,5,2,0,Resonator,0,275,48,25,1,261,tesla,vial,1,-1,323,0,1,0,moth,2,cavity,0,2,pepper=3 missile=3 twin=1 cavity=1 steady=1 fuse=2
+7,3,643703,PAX-9,0,10,1,122,12,1,2,0,Carillon,0,174,16,9,0,116,tesla,micro,1,-1,159,0,0,0,vial,1,plasma,0,2,time=1
+7,4,644434,Ayla Noor,0,19,2,245,15,4,2,0,Carillon,0,295,64,32,1,192,rail,jar,2,-1,400,0,2,0,glass,1,resonator,1,2,magnet=1 glove=1 resonator=1 shield=3 egg=3
+7,5,645165,Ivo Kade,1,12,1,132,4,2,2,0,Censer,0,236,16,13,1,93,scatter,moth,1,-1,219,0,0,0,glass,1,echoes,1,1,twin=3 ball=1
+7,6,645896,Ivo Kade,2,24,3,305,12,4,3,0,Carillon,0,426,80,32,2,269,fire,glass,2,-1,496,0,0,0,moth,2,echoes,0,1,shield=1 clover=3 lens=1 egg=2 twin=2 steady=2 donut=2
+7,7,646627,Ivo Kade,3,8,1,90,3,7,3,0,Orbiter,0,157,0,7,0,102,scatter,vial,1,-1,151,0,0,0,micro,1,plasma,1,0,missile=1 ice=1
+7,8,647358,Ayla Noor,2,14,1,144,4,8,2,0,The_Choir,0,337,64,22,1,87,rail,glass,1,-1,353,0,0,0,micro,1,release,1,0,shield=2 shoe=1 crown=1
+7,9,648089,Dr. Niko Sen,0,6,0,70,10,4,1,0,Fleck,0,124,0,5,0,44,tesla,glass,1,-1,86,0,0,0,-,0,-,1,1,donut=1 egg=1
+7,10,648820,Lumi Bell,0,6,0,71,10,4,1,0,Glimmer,0,141,16,6,0,48,swarm,jar,1,-1,96,0,0,0,-,0,-,0,1,ufo=1 glove=1
+7,11,649551,PAX-9,2,23,2,341,8,9,2,0,The_Choir,0,299,0,34,4,67,bounce,vial,2,-1,387,0,0,0,micro,1,plasma,2,0,ice=1 steady=3 tooth=2 coolant=1 star=2 fuse=2
+7,12,650282,Sora Venn,2,10,1,124,4,9,2,0,Carillon,0,213,32,10,0,115,swarm,glass,1,-1,210,0,1,0,moth,1,echoes,1,0,time=1 twin=1
+7,13,651013,Ivo Kade,3,27,3,356,13,0,5,0,Corona,0,421,80,31,2,262,fire,vial,2,-1,409,0,1,0,jar,2,aurora,2,2,coil=1 steady=1 time=2 bolt=2 fuse=2 shoe=2 ice=2
+7,14,651744,Ayla Noor,2,14,1,155,4,2,3,0,The_Choir,0,230,32,18,0,179,bounce,jar,1,-1,257,0,1,0,micro,1,anchor,1,1,bolt=2 wing=1 star=1
+7,15,652475,Dr. Niko Sen,1,11,1,125,4,3,2,0,Overtone,0,183,16,12,0,136,rocket,moth,1,-1,156,0,0,0,jar,1,link,0,1,clover=3 magnet=1
+7,16,653206,Lumi Bell,1,14,1,163,4,3,2,0,Atlas,0,165,0,23,0,203,syrup,vial,1,-1,203,0,0,0,micro,1,plasma,0,1,fuse=1 missile=1 shoe=1 tooth=1 ice=1
+7,17,653937,PAX-9,2,14,1,157,4,3,3,0,Magnetar,0,200,16,17,1,144,bounce,moth,1,-1,214,0,0,0,jar,1,link,1,1,twin=1 lens=1 coil=1 clover=1
+7,18,654668,Sora Venn,2,14,1,172,4,3,3,0,The_Binary,0,221,48,23,0,201,snub,vial,1,-1,232,0,2,0,glass,1,quench,1,1,ice=1 pepper=1 mint=1
+7,19,655399,Ivo Kade,5,11,1,111,4,4,5,0,Corona,0,148,0,10,0,119,snub,jar,1,-1,157,0,0,0,glass,1,resonator,0,0,ufo=1 magnet=1 coil=1
+7,20,656130,Ayla Noor,3,6,0,81,2,4,3,0,The_Iris,0,153,0,14,1,34,popper,jar,1,-1,137,0,0,0,-,0,-,0,0,magnet=1
+7,21,656861,Dr. Niko Sen,2,14,1,170,4,7,2,0,Magnetar,0,234,48,14,2,72,swarm,moth,1,-1,210,0,0,0,jar,1,link,1,0,liner=1 magnet=1 clover=1 link=1
+7,22,657592,Lumi Bell,2,14,1,148,4,7,2,0,The_Choir,0,190,32,20,0,187,syrup,glass,1,-1,245,0,0,0,moth,1,echoes,1,0,crown=2 echoes=1 shield=1
+7,23,658323,PAX-9,3,14,1,174,4,7,3,0,Atlas,0,218,64,18,0,227,tesla,vial,1,-1,247,0,0,0,jar,1,aurora,1,0,fuse=3
+7,24,659054,Sora Venn,3,14,1,160,4,7,3,0,Magnetar,0,281,32,23,0,168,tesla,vial,1,-1,253,0,1,0,jar,1,aurora,2,0,fuse=1 coolant=1 bolt=1
+7,25,659785,Ivo Kade,5,19,2,234,7,6,6,0,Corona,0,352,80,20,2,53,scatter,glass,1,-1,409,0,0,0,moth,2,echoes,1,1,shield=1 steady=1 donut=1 egg=1 lens=2
+7,26,660516,Ayla Noor,3,23,3,309,12,8,4,0,Anvil,0,432,80,49,2,189,bounce,glass,1,-1,602,0,0,0,micro,3,release,0,1,shield=1 donut=1 crown=1 steady=1 wing=2 tooth=2 release=1
+7,27,661247,Dr. Niko Sen,2,13,1,144,4,1,3,0,Hoarfrost,0,187,16,12,1,143,rocket,moth,1,-1,192,0,1,0,micro,1,leak,1,1,clover=2 lens=1 star=1
+7,28,661978,Lumi Bell,2,9,1,108,3,0,3,0,Carillon,0,198,48,16,0,130,syrup,micro,1,-1,160,0,0,0,vial,1,plasma,0,1,mass=1 star=1
+7,29,662709,PAX-9,3,25,3,306,13,0,5,0,Carillon,0,403,96,36,2,193,disc,micro,2,-1,406,0,2,0,jar,2,anchor,1,2,wing=2 star=2 anchor=1 magnet=2 coil=2 glove=2
+7,30,663440,Sora Venn,3,24,3,308,12,11,4,0,Corona,0,400,96,36,0,353,swarm,moth,3,-1,504,0,2,0,glass,1,echoes,0,1,ball=2 mint=2 shield=2 ghost=2
+7,31,664171,Ivo Kade,6,14,1,167,4,3,7,0,Magnetar,0,318,64,16,1,131,snub,vial,1,-1,259,0,0,0,glass,1,quench,0,1,ice=2 quench=1
+7,32,664902,Ayla Noor,4,14,1,155,4,0,5,0,The_Binary,0,244,16,24,1,117,rail,micro,1,-1,323,0,1,0,moth,1,leak,0,1,shoe=1 time=1 ghost=2
+8,1,762020,Ayla Noor,0,23,2,291,16,5,2,0,The_Binary,0,322,16,45,2,125,popper,moth,2,-1,456,0,0,0,jar,1,link,2,2,ball=1 clover=2 link=1 magnet=2 coil=2
+8,2,762751,Ivo Kade,0,12,1,136,12,1,2,0,Bastion,0,210,32,21,1,111,rocket,glass,1,-1,244,0,1,0,jar,1,resonator,0,2,shoe=1 egg=1 glove=1 mint=1
+8,3,763482,Sora Venn,0,9,1,92,11,0,2,0,Overtone,0,143,0,16,0,93,spinner,vial,1,-1,162,0,0,0,glass,1,quench,2,2,shoe=1 ice=1
+8,4,764213,PAX-9,0,22,2,278,16,5,2,0,Magnetar,0,405,80,35,2,190,bounce,moth,1,-1,391,0,1,0,micro,1,leak,2,2,twin=1 clover=2 leak=1 lens=1 tooth=2 ghost=2
+8,5,764944,PAX-9,2,21,2,289,8,3,3,0,Hoarfrost,0,305,32,39,2,112,tesla,vial,2,-1,354,0,0,0,moth,1,cavity,1,1,fuse=1 coolant=3 twin=3 missile=1
+8,6,765675,PAX-9,3,21,2,268,8,3,4,0,Resonator,0,268,32,21,1,229,disc,moth,1,-1,353,0,0,0,jar,2,link,1,1,shoe=1 twin=2 ball=1 bolt=1 magnet=1 clover=2
+8,7,766406,Sora Venn,2,17,2,185,7,7,2,0,Helion,0,284,64,21,0,207,spinner,jar,1,-1,298,0,0,0,vial,2,aurora,0,0,glove=1 magnet=1 ice=3 bolt=2
+8,8,767137,Ivo Kade,2,16,2,171,7,8,2,0,Overtone,0,251,64,16,0,185,scatter,jar,2,-1,267,0,0,0,moth,1,link,1,0,ufo=1 bolt=1 magnet=1 ball=1 clover=2
+8,9,767868,Ayla Noor,2,18,2,223,7,2,3,0,Censer,0,232,80,37,0,288,fire,micro,1,-1,334,0,1,0,jar,2,anchor,1,1,wing=3 glove=1 pulse=1 anchor=1 coil=2
+8,10,768599,Dr. Niko Sen,0,16,2,167,15,4,2,0,Carillon,0,243,48,19,0,197,tesla,micro,1,-1,254,0,0,0,glass,2,release,1,2,star=2 pulse=3 wing=1
+8,11,769330,Lumi Bell,0,18,2,212,15,4,2,0,Corona,0,209,16,28,2,108,swarm,jar,2,-1,318,0,1,0,micro,1,anchor,0,2,ufo=1 glove=1 steady=1 tooth=1 mass=2
+8,12,770061,PAX-9,4,37,4,553,22,1,7,0,Null_vector,0,662,80,45,4,277,disc,vial,2,0,536,0,2,0,moth,2,cavity,0,3,ice=2 fuse=3 coolant=1 pepper=3 lens=2 cavity=1 steady=2
+8,13,770792,Ivo Kade,2,10,1,108,4,2,3,0,Corona,0,224,16,14,2,31,fire,jar,1,-1,163,0,1,0,moth,1,link,0,1,magnet=1
+8,14,771523,Lumi Bell,2,10,1,127,4,8,2,0,Overtone,0,193,32,16,0,131,scatter,glass,1,-1,176,0,1,0,vial,1,quench,0,0,crown=1 egg=1 pepper=1
+8,15,772254,Ayla Noor,3,7,0,81,2,4,3,0,The_Iris,0,126,0,16,0,99,popper,moth,1,-1,148,0,0,0,-,0,-,0,0,steady=1
+8,16,772985,PAX-9,7,11,1,109,4,0,8,0,Resonator,0,163,0,13,0,112,tesla,jar,1,-1,150,0,0,0,micro,1,anchor,0,1,glove=1 magnet=1 tooth=1 liner=1
+8,17,773716,Vega Rhee,0,37,4,563,30,1,4,0,Planetoid,0,405,176,48,0,688,snub,jar,2,0,533,0,0,0,vial,2,aurora,1,4,glove=3 coil=1 pepper=3 ice=1 shoe=3 bolt=2 ufo=2
+8,18,774447,Sora Venn,2,12,1,134,4,1,3,0,Carillon,0,174,16,16,0,153,swarm,jar,1,-1,185,0,1,0,vial,1,aurora,1,1,coil=2 ufo=1
+8,19,775178,Dr. Niko Sen,2,20,2,232,8,2,3,0,Hoarfrost,0,401,144,27,3,63,tesla,micro,1,-1,310,0,0,0,glass,2,release,0,1,wing=2 crown=1 mint=2 release=1 tooth=2
+8,20,775909,Ivo Kade,3,22,2,273,8,2,4,0,The_Binary,0,427,80,33,2,81,fire,vial,1,-1,397,0,2,0,micro,2,plasma,0,1,time=3 ice=1 plasma=1 liner=1 shoe=2 tooth=2
+8,21,776640,Lumi Bell,2,14,1,143,4,2,3,0,The_Binary,0,197,16,17,2,34,scatter,jar,1,-1,190,0,2,0,glass,1,resonator,0,1,bolt=1 ufo=2 shoe=1 magnet=1 shield=1
+8,22,777371,Ayla Noor,3,34,4,533,21,0,6,0,Laser_grid,0,634,224,76,2,430,popper,moth,3,0,712,0,0,0,jar,2,link,2,3,clover=3 lens=3 twin=3 link=1 ufo=3 ball=2 coil=2
+8,23,778102,PAX-9,8,18,2,199,7,7,8,0,Overtone,0,330,0,23,3,24,rocket,jar,1,-1,294,0,1,0,glass,2,resonator,0,0,magnet=2 shield=2 mint=1 bolt=2 egg=2
+8,24,778833,Vega Rhee,4,14,1,161,4,5,4,0,Anvil,0,305,32,18,1,126,snub,vial,1,-1,264,0,0,0,micro,1,plasma,1,0,coolant=1 pepper=1 tooth=1 mass=1
+8,25,779564,Sora Venn,3,14,2,142,6,7,3,0,Censer,0,288,16,25,0,149,spinner,moth,2,-1,219,0,0,0,jar,1,link,1,0,twin=1 clover=1 steady=1 ufo=1
+8,26,780295,Dr. Niko Sen,3,17,2,209,7,1,4,0,Hoarfrost,0,277,48,27,1,179,tesla,glass,1,-1,265,0,1,0,jar,1,resonator,1,1,mint=3 crown=1
+8,27,781026,Ivo Kade,4,28,3,456,13,3,5,0,Hoarfrost,0,494,128,42,3,244,rocket,glass,2,-1,638,0,1,0,vial,2,quench,3,1,mint=1 shield=1 pepper=3 donut=3 ice=3 missile=2 quench=1
+8,28,781757,Lumi Bell,3,13,1,167,4,6,3,0,Planetoid,0,169,0,20,0,201,popper,jar,1,-1,262,0,0,0,glass,1,resonator,0,0,time=1
+8,29,782488,Ayla Noor,6,10,1,106,4,4,6,0,Overtone,0,183,16,11,0,113,popper,vial,1,-1,202,0,0,0,moth,1,cavity,1,0,ice=1 fuse=1
+8,30,783219,PAX-9,8,20,2,269,8,15,8,0,Anvil,0,367,64,27,2,63,bounce,moth,1,-1,306,0,0,0,jar,2,link,2,0,ghost=1 clover=3 link=1 twin=2 bolt=2
+8,31,783950,Vega Rhee,4,16,2,160,7,0,5,0,Ferroform,0,309,32,11,2,87,rail,moth,1,-1,299,0,0,0,glass,2,echoes,0,1,ghost=1 donut=1 crown=1 time=2
+8,32,784681,Sora Venn,3,14,1,145,4,3,4,0,Magnetar,0,231,16,28,0,158,spinner,moth,1,-1,247,0,0,0,micro,1,leak,1,1,ghost=1 clover=1 ball=1
+9,1,881799,PAX-9,0,10,1,105,12,1,2,0,Carillon,0,197,32,11,0,107,tesla,moth,1,-1,156,0,0,0,jar,1,link,0,2,lens=1 ghost=1 steady=1
+9,2,882530,Ayla Noor,0,14,1,159,12,1,2,0,The_Choir,0,266,32,19,2,34,popper,jar,1,-1,242,0,0,0,vial,1,aurora,0,2,time=1 ice=1 pepper=1 shoe=1
+9,3,883261,Ivo Kade,0,21,2,262,16,5,2,0,Helion,0,315,96,16,0,284,scatter,micro,2,-1,366,0,0,0,jar,1,anchor,1,2,star=1 wing=3 mass=1 bolt=1 coil=2 glove=2
+9,4,883992,Sora Venn,0,21,2,273,16,5,2,0,Atlas,0,289,32,34,0,311,spinner,jar,1,-1,450,0,0,0,glass,2,resonator,1,2,bolt=3 egg=1 magnet=3 mint=2
+9,5,884723,Sora Venn,2,11,1,133,4,9,2,0,Dipole,0,170,16,19,0,158,spinner,moth,1,-1,250,0,0,0,jar,1,link,1,0,time=1 lens=1
+9,6,885454,Lumi Bell,0,12,1,153,12,1,2,0,Overtone,0,198,16,29,0,162,scatter,glass,1,-1,238,0,1,0,moth,1,echoes,1,2,shoe=1 echoes=1 twin=1
+9,7,886185,Ivo Kade,2,14,1,161,4,9,2,0,Magnetar,0,239,32,16,0,167,scatter,jar,1,-1,257,0,0,0,vial,1,aurora,1,0,shoe=1 liner=1 glove=1 steady=1 magnet=1 missile=1
+9,8,886916,Sora Venn,2,13,1,142,4,3,3,0,Atlas,0,185,16,13,0,165,spinner,jar,1,-1,245,0,1,0,moth,1,link,0,1,time=1 magnet=1 clover=1
+9,9,887647,Ivo Kade,2,7,0,96,2,1,3,0,The_Iris,0,142,16,8,0,81,scatter,glass,1,-1,164,0,0,0,-,0,-,1,1,mint=2 shield=1
+9,10,888378,Ayla Noor,2,15,1,176,5,6,2,0,The_Binary,0,246,64,38,0,200,popper,glass,1,-1,380,0,0,0,micro,1,release,1,0,egg=1 donut=3 crown=1
+9,11,889109,Dr. Niko Sen,0,13,1,147,12,1,2,0,Magnetar,0,188,32,17,0,162,spinner,glass,1,-1,236,0,0,0,jar,1,resonator,0,2,shield=1 bolt=1 donut=1
+9,12,889840,Lumi Bell,2,14,1,150,4,5,2,0,Magnetar,0,182,32,23,0,182,popper,jar,1,-1,225,0,2,0,glass,1,resonator,0,0,glove=1 egg=1 bolt=1
+9,13,890571,PAX-9,2,22,2,275,8,9,2,0,Bastion,0,293,48,21,2,165,rocket,vial,2,-1,367,0,2,0,glass,1,quench,1,0,ice=1 fuse=1 shield=3 coolant=1 egg=2 crown=2
+9,14,891302,Sora Venn,3,14,1,143,4,7,3,0,Magnetar,0,248,16,21,2,26,spinner,glass,1,-1,285,0,1,0,vial,1,quench,1,0,donut=1 steady=1 time=1 crown=1 coolant=1
+9,15,892033,Ivo Kade,3,14,1,152,4,5,3,0,Magnetar,0,270,64,15,2,42,scatter,glass,1,-1,269,0,0,0,vial,1,quench,1,0,crown=1 egg=1 coolant=1 liner=1
+9,16,892764,Ayla Noor,2,34,4,524,21,9,4,0,Null_vector,0,643,160,63,5,200,popper,moth,2,0,795,0,0,0,micro,3,leak,2,2,twin=3 clover=3 pulse=3 star=2 time=2 ghost=2 steady=2
+9,17,893495,Ivo Kade,3,7,0,87,2,7,3,0,The_Iris,0,113,0,10,0,92,scatter,glass,1,-1,168,0,0,0,-,0,-,1,0,donut=1 mint=1
+9,18,894226,Lumi Bell,2,23,2,312,8,3,3,0,The_Binary,0,356,144,40,0,370,swarm,vial,2,-1,414,0,0,0,glass,1,quench,1,1,ice=2 donut=1 shield=3 crown=1 egg=2 missile=2
+9,19,894957,Ayla Noor,4,22,2,285,8,0,6,0,Helion,0,355,80,34,1,264,rail,micro,1,-1,463,0,2,0,jar,1,anchor,0,2,time=2 pulse=3 wing=1 tooth=2
+9,20,895688,PAX-9,2,15,1,156,5,4,3,0,The_Binary,0,225,32,21,0,187,bounce,vial,1,-1,231,0,0,0,moth,1,cavity,1,1,liner=1 twin=1 fuse=1 clover=1
+9,21,896419,Vega Rhee,0,17,2,194,15,4,2,0,Corona,0,292,96,14,0,205,rail,glass,2,-1,378,0,0,0,vial,1,quench,0,2,egg=1 shield=1 quench=1 fuse=1 pepper=1 shoe=2
+9,22,897150,Sora Venn,3,13,1,156,4,3,4,0,The_Binary,0,292,64,30,2,91,spinner,jar,1,-1,248,0,0,0,glass,1,resonator,1,1,bolt=1 mint=1 donut=1
+9,23,897881,Dr. Niko Sen,2,43,5,685,33,4,5,1,none,0,555,128,46,6,232,tesla,vial,3,0,612,64,0,0,micro,2,plasma,2,3,ice=3 mass=3 pulse=3 plasma=1 fuse=3 wing=3 missile=2
+9,24,898612,Vega Rhee,2,21,2,235,8,2,3,0,Carillon,0,325,48,36,2,92,syrup,micro,1,-1,368,0,1,0,moth,2,leak,2,1,time=2 mass=3 ghost=1 leak=1 clover=2
+9,25,899343,Mica,0,14,1,162,12,1,2,0,Atlas,0,244,32,20,0,193,popper,glass,1,-1,290,0,1,0,vial,1,quench,2,2,crown=1 quench=1 mint=1
+9,26,900074,Ayla Noor,6,18,2,199,7,0,7,0,Overtone,0,299,16,34,3,63,fire,jar,2,-1,292,0,2,0,micro,1,anchor,0,1,ufo=1 shoe=1 liner=1 mass=1 glove=1 star=2
+9,27,900805,Ivo Kade,3,11,1,128,4,3,4,0,Carillon,0,190,16,9,0,110,rocket,vial,1,-1,171,0,0,0,jar,1,aurora,0,1,fuse=1 ice=1 bolt=1 steady=1
+9,28,901536,Sora Venn,4,29,3,390,13,4,5,0,Fleck,0,480,176,46,0,457,spinner,vial,2,-1,492,0,0,0,glass,2,quench,2,1,pepper=3 ice=1 mint=2 egg=2 quench=1
+9,29,902267,PAX-9,3,17,2,207,7,3,4,0,Corona,0,261,32,32,0,236,disc,vial,2,-1,252,0,0,0,moth,1,cavity,0,1,ice=1 pepper=1 missile=1 cavity=1 ghost=1 lens=2
+9,30,902998,Lumi Bell,3,27,3,369,13,8,4,0,Carillon,0,352,32,34,2,335,popper,vial,1,-1,403,0,1,0,jar,2,aurora,2,1,pepper=2 aurora=1 magnet=3 ice=2 shoe=2
+9,31,903729,Dr. Niko Sen,5,23,2,283,8,0,7,0,The_Choir,0,342,80,23,0,322,tesla,vial,2,-1,271,0,0,0,moth,1,cavity,2,2,ice=1 lens=3 missile=1 ball=2 ghost=2
+9,32,904460,Vega Rhee,3,15,1,178,5,7,3,0,Atlas,0,207,16,17,0,198,rail,jar,1,-1,237,0,1,0,vial,1,aurora,0,0,time=1 bolt=1 aurora=1 fuse=1 glove=1
+10,1,143125,Ivo Kade,0,18,2,218,15,4,2,0,Resonator,0,366,112,19,2,115,rocket,glass,2,-1,359,0,0,0,jar,1,resonator,1,2,mint=2 shield=1 time=1 ufo=2 resonator=1
+10,2,143856,Sora Venn,0,19,2,239,15,4,2,0,Carillon,0,336,80,31,0,249,spinner,jar,1,-1,373,0,0,0,micro,2,anchor,2,2,ufo=1 glove=1 pulse=1 coil=1 wing=2 mass=2
+10,3,144587,PAX-9,0,24,2,307,16,5,2,0,Atlas,0,337,64,31,2,177,bounce,jar,2,-1,358,0,0,0,vial,1,aurora,1,2,bolt=2 ufo=1 glove=1 fuse=2 aurora=1
+10,4,145318,Ivo Kade,2,37,4,527,22,8,4,0,Ferroform,0,495,128,27,5,248,rocket,micro,3,0,685,0,0,0,glass,2,release,3,2,mass=3 mint=3 shield=3 egg=2 donut=3 wing=2 release=1
+10,5,146049,PAX-9,2,13,1,136,4,9,2,0,Magnetar,0,212,0,17,1,113,tesla,moth,1,-1,229,0,1,0,glass,1,echoes,0,0,clover=2 shoe=1
+10,6,146780,Lumi Bell,0,15,1,178,13,2,2,0,Magnetar,0,176,48,15,0,240,popper,micro,1,-1,296,0,2,0,vial,1,plasma,0,2,mass=2 time=1 fuse=1
+10,7,147511,Ayla Noor,0,19,2,230,15,4,2,0,Resonator,0,277,64,36,0,246,bounce,glass,1,-1,393,0,0,0,jar,1,resonator,1,2,steady=1 donut=2 ufo=1 shield=2
+10,8,148242,PAX-9,2,40,4,696,23,2,5,0,Orbiter,0,637,144,19,5,341,rocket,jar,2,0,586,0,0,0,vial,3,aurora,4,3,bolt=3 ice=3 pepper=2 ufo=2 magnet=3 glove=2 liner=2
+10,9,148973,Vega Rhee,0,7,0,90,10,4,1,0,The_Iris,0,130,0,12,0,89,rail,micro,1,-1,149,0,0,0,-,0,-,1,1,star=1 mass=1
+10,10,149704,Sora Venn,2,14,1,145,4,8,2,0,The_Choir,0,259,64,14,0,147,snub,vial,1,-1,240,0,0,0,micro,1,plasma,1,0,pepper=1 pulse=1 star=1
+10,11,150435,Dr. Niko Sen,0,34,4,509,29,0,4,0,Null_vector,0,455,144,42,0,609,spinner,vial,2,0,428,0,2,0,moth,3,cavity,0,4,ball=3 ghost=3 twin=2 pepper=2 coolant=2 ice=2 steady=2
+10,12,151166,Ivo Kade,4,22,2,303,8,4,5,0,Corona,0,359,128,32,0,332,scatter,micro,1,-1,452,0,0,0,jar,1,anchor,1,1,star=1 pulse=3 magnet=1 glove=1 ufo=2
+10,13,151897,Lumi Bell,2,15,1,151,5,7,2,0,The_Binary,0,224,16,17,0,180,scatter,glass,1,-1,254,0,1,0,vial,1,quench,1,0,mint=1 steady=1 donut=1 shield=1
+10,14,152628,Ayla Noor,2,22,3,288,12,6,3,0,Anvil,0,455,64,38,2,114,popper,jar,3,-1,481,0,0,0,micro,1,anchor,2,1,ufo=2 liner=1 mass=1 star=3 wing=2
+10,15,153359,PAX-9,5,18,2,211,7,4,6,0,Hoarfrost,0,277,48,28,1,213,tesla,glass,1,-1,317,0,1,0,moth,2,echoes,0,1,mint=1 time=1 clover=1 shield=1 lens=2 ball=2
+10,16,154090,Vega Rhee,1,13,1,131,4,3,2,0,Atlas,0,188,16,10,0,151,rail,vial,1,-1,196,0,1,0,jar,1,aurora,0,1,liner=1 ice=1 missile=1
+10,17,154821,Sora Venn,2,17,2,187,7,5,3,0,Resonator,0,322,80,38,1,161,spinner,glass,2,-1,343,0,0,0,moth,1,echoes,0,1,donut=2 mint=3
+10,18,155552,Dr. Niko Sen,4,7,0,84,2,2,4,0,The_Iris,0,172,16,8,0,86,tesla,moth,1,-1,96,0,0,0,-,0,-,0,0,liner=1
+10,19,156283,Ivo Kade,5,17,2,203,7,6,6,0,Carillon,0,279,16,14,0,221,snub,jar,1,-1,273,0,0,0,moth,2,link,0,1,ufo=1 twin=1 lens=1 coil=1 magnet=2 liner=2
+10,20,157014,Lumi Bell,2,12,1,145,4,1,3,0,Helion,0,237,16,27,0,160,syrup,vial,1,-1,208,0,0,0,glass,1,quench,0,1,time=1 donut=1 shoe=1 shield=1
+10,21,157745,Ayla Noor,3,17,2,171,7,5,4,0,Resonator,0,249,0,32,1,122,popper,jar,2,-1,263,0,1,0,moth,1,link,0,1,glove=3 ufo=1 liner=1 coil=1 time=2
+10,22,158476,PAX-9,6,14,1,144,4,1,7,0,The_Binary,0,250,48,18,0,155,bounce,jar,1,-1,197,0,0,0,micro,1,anchor,0,1,ufo=2 glove=2
+10,23,159207,Vega Rhee,2,17,2,188,7,0,3,0,Planetoid,0,296,32,16,0,224,rail,vial,1,-1,283,0,0,0,moth,2,cavity,0,1,ice=2 pepper=1 clover=1
+10,24,159938,Sora Venn,3,14,1,170,4,1,4,0,Magnetar,0,264,48,15,0,203,snub,vial,1,-1,295,0,0,0,glass,1,quench,0,1,ice=2 crown=1 missile=1
+10,25,160669,Dr. Niko Sen,4,13,1,142,4,6,4,0,Corona,0,202,16,21,0,152,swarm,micro,1,-1,186,0,0,0,vial,1,plasma,0,0,pulse=1 missile=1
+10,26,161400,Ivo Kade,6,15,1,172,5,4,7,0,The_Binary,0,260,48,18,1,142,snub,jar,1,-1,235,0,1,0,vial,1,aurora,1,1,time=1 ice=1 glove=1
+10,27,162131,Lumi Bell,3,15,1,189,5,6,3,0,Magnetar,0,231,16,23,1,182,syrup,vial,1,-1,280,0,0,0,glass,1,quench,1,0,shoe=1 pepper=1 ice=1
+10,28,162862,Ayla Noor,4,20,2,228,8,1,5,0,Censer,0,261,16,26,2,153,popper,moth,2,-1,354,0,0,0,vial,1,cavity,1,1,ball=2 shoe=1 coolant=1 twin=1 cavity=1 clover=2 liner=2
+10,29,163593,PAX-9,7,32,3,435,14,10,8,0,The_Binary,0,536,96,35,0,450,tesla,vial,2,-1,443,0,0,0,micro,2,plasma,0,1,missile=2 ice=3 star=1 shoe=2 pepper=3 steady=2 tooth=2
+10,30,164324,Vega Rhee,3,14,1,160,4,4,3,0,The_Binary,0,284,48,17,2,6,rail,moth,1,-1,238,0,1,0,micro,1,leak,0,0,ball=1 twin=2 lens=1 steady=1 tooth=1
+10,31,165055,Sora Venn,4,16,2,175,7,8,4,0,Resonator,0,258,16,13,0,196,swarm,micro,2,-1,287,0,2,0,vial,1,plasma,0,0,star=2 pulse=1 steady=1 fuse=1
+10,32,165786,Dr. Niko Sen,4,13,1,134,4,10,4,0,Magnetar,0,214,48,16,0,150,spinner,jar,1,-1,167,0,0,0,micro,1,anchor,0,0,coil=2 star=1
+11,1,262904,Ayla Noor,0,20,2,255,16,5,2,0,Bastion,0,308,96,42,1,229,fire,glass,2,-1,413,0,1,0,jar,1,resonator,1,2,donut=3 ufo=2 resonator=1
+11,2,263635,Ivo Kade,0,6,0,73,10,4,1,0,The_Iris,0,153,32,11,0,70,scatter,glass,1,-1,136,0,0,0,-,0,-,0,1,egg=1 steady=1
+11,3,264366,Sora Venn,0,21,2,290,16,5,2,0,Anvil,0,329,96,29,1,243,swarm,moth,1,-1,364,0,1,0,jar,2,link,0,2,ball=2 clover=1 link=1 time=2 twin=2
+11,4,265097,PAX-9,0,32,4,500,29,0,4,0,Ferroform,0,477,80,39,3,289,disc,vial,3,0,511,0,2,0,moth,1,cavity,0,4,ice=2 fuse=3 clover=2 pepper=3 lens=3 liner=2 twin=2
+11,5,265828,Lumi Bell,0,14,1,142,12,1,2,0,Magnetar,0,165,16,15,0,177,scatter,vial,1,-1,237,0,1,0,moth,1,cavity,0,2,coolant=2 clover=1 twin=1
+11,6,266559,Vega Rhee,0,16,2,169,15,4,2,0,Corona,0,276,32,15,0,201,rail,micro,2,-1,309,0,0,0,vial,1,plasma,0,2,star=1 tooth=1 fuse=1 mass=1 missile=2
+11,7,267290,Sora Venn,2,22,2,269,8,3,3,0,Carillon,0,423,128,26,0,288,snub,micro,2,-1,405,0,0,0,jar,1,anchor,1,1,time=1 star=1 coil=1 pulse=1 mass=2
+11,8,268021,Dr. Niko Sen,0,7,0,90,10,4,1,0,The_Iris,0,120,16,6,0,112,rocket,jar,1,-1,108,0,0,0,-,0,-,0,1,bolt=1
+11,9,268752,Ivo Kade,1,9,1,100,3,2,2,0,Corona,0,205,16,11,0,108,scatter,glass,1,-1,189,0,0,0,moth,1,echoes,0,1,shield=2 donut=1
+11,10,269483,Lumi Bell,2,16,2,196,7,8,2,0,Overtone,0,318,32,26,2,74,popper,vial,1,-1,284,0,1,0,micro,1,plasma,0,0,missile=1 time=1 tooth=1 star=2
+11,11,270214,Ayla Noor,2,17,2,207,7,2,3,0,Helion,0,338,128,27,2,94,rail,moth,1,-1,366,0,0,0,jar,2,link,1,1,ghost=1 clover=3 magnet=1 link=1 lens=1 shoe=2
+11,12,270945,PAX-9,4,12,1,152,4,4,4,0,Resonator,0,211,0,10,0,160,bounce,vial,1,-1,175,0,0,0,moth,1,cavity,2,0,ice=1 fuse=1 clover=1 lens=1
+11,13,271676,Vega Rhee,2,10,1,105,4,8,2,0,Corona,0,180,0,10,0,123,snub,micro,1,-1,186,0,0,0,jar,1,anchor,0,0,mass=1
+11,14,272407,Sora Venn,3,22,2,295,8,3,4,0,The_Binary,0,392,64,43,2,143,spinner,vial,1,-1,370,0,0,0,glass,1,quench,0,1,ice=3 pepper=1 egg=3 missile=2 quench=1
+11,15,273138,Dr. Niko Sen,1,7,0,89,2,1,2,0,The_Iris,0,124,0,9,0,90,rocket,jar,1,-1,104,0,1,0,-,0,-,1,1,shoe=1
+11,16,273869,Ivo Kade,2,22,2,280,8,0,3,0,Atlas,0,327,48,15,2,136,rocket,jar,1,-1,347,0,0,0,micro,2,anchor,1,1,coil=3 bolt=3 mass=1 tooth=1 glove=3 time=2
+11,17,274600,Lumi Bell,2,13,1,132,4,2,3,0,The_Choir,0,194,0,25,1,91,swarm,glass,1,-1,208,0,1,0,jar,1,resonator,0,1,donut=1 time=1 bolt=1 crown=1 resonator=1
+11,18,275331,Ayla Noor,3,10,1,123,4,6,3,0,Corona,0,192,16,18,0,136,popper,glass,1,-1,235,0,0,0,vial,1,quench,1,0,egg=2 mint=1 fuse=1
+11,19,276062,PAX-9,4,19,2,235,7,11,4,0,Resonator,0,275,32,24,1,157,bounce,vial,2,-1,244,0,0,0,moth,1,cavity,2,0,pepper=1 coolant=1 missile=2 fuse=1 lens=2 twin=2
+11,20,276793,Vega Rhee,2,14,1,156,4,2,3,0,Carillon,0,278,48,12,2,38,snub,vial,1,-1,211,0,1,0,jar,1,aurora,2,1,ice=2 magnet=1 pepper=1 coil=1
+11,21,277524,Sora Venn,4,15,1,159,5,8,4,0,Magnetar,0,224,16,18,0,162,spinner,micro,1,-1,296,0,0,0,glass,1,release,1,0,pulse=1 wing=1 star=1 crown=1 tooth=1
+11,22,278255,Dr. Niko Sen,2,12,1,139,4,5,2,0,Resonator,0,163,0,14,1,95,spinner,micro,1,-1,190,0,0,0,jar,1,anchor,0,0,star=1 wing=1
+11,23,278986,Ivo Kade,3,26,3,357,13,5,4,0,Ferroform,0,434,160,39,0,421,fire,vial,3,-1,466,0,0,0,micro,1,plasma,0,1,pepper=1 wing=1 star=1 tooth=3 pulse=2 shoe=2
+11,24,279717,Lumi Bell,3,15,2,182,7,1,4,0,Overtone,0,234,16,23,2,89,syrup,vial,1,-1,247,0,0,0,moth,1,cavity,1,1,shoe=2 ice=2 steady=1
+11,25,280448,Ayla Noor,3,20,2,245,8,6,4,0,Hoarfrost,0,373,48,38,2,158,popper,micro,2,-1,472,0,0,0,jar,1,anchor,1,1,mass=3 wing=1 pulse=1 time=2
+11,26,281179,PAX-9,4,18,2,212,7,1,6,0,Carillon,0,277,64,16,0,212,bounce,moth,2,-1,280,0,0,0,jar,1,link,1,2,clover=1 ufo=1 magnet=1 coil=2
+11,27,281910,Vega Rhee,3,24,3,302,12,6,4,0,Resonator,0,496,112,33,4,52,snub,moth,2,-1,463,0,0,0,micro,2,leak,0,1,twin=2 tooth=3 ghost=2 leak=1
+11,28,282641,Sora Venn,4,15,2,176,7,3,5,0,Overtone,0,220,0,15,0,186,swarm,vial,2,-1,250,0,1,0,moth,1,cavity,0,1,missile=1 time=2 shoe=1 coolant=2
+11,29,283372,Dr. Niko Sen,2,12,1,129,4,9,2,0,Resonator,0,187,0,9,1,88,swarm,jar,1,-1,135,0,1,0,moth,1,link,0,0,bolt=1 glove=1 liner=1 clover=1 twin=1
+11,30,284103,Ivo Kade,4,14,1,156,4,9,4,0,The_Binary,0,246,64,20,0,170,fire,moth,1,-1,213,0,0,0,jar,1,link,0,0,ball=2 magnet=1 coil=1
+11,31,284834,Lumi Bell,4,17,2,180,7,8,4,0,Carillon,0,249,32,25,0,212,syrup,vial,2,-1,272,0,0,0,glass,1,quench,0,0,coolant=2 time=1 pepper=1 ice=2 egg=2
+11,32,285565,Ayla Noor,4,14,1,171,4,10,4,0,The_Choir,0,277,64,26,2,34,rail,glass,1,-1,299,0,2,0,moth,1,echoes,1,0,shield=1 steady=1 mint=2 shoe=1 crown=1
+12,1,382683,PAX-9,0,20,2,233,16,5,2,0,Overtone,0,286,64,22,0,247,disc,jar,1,-1,338,0,1,0,vial,1,aurora,1,2,shoe=1 fuse=1 pepper=1 ice=2
+12,2,383414,Ayla Noor,0,23,2,282,16,5,2,0,Atlas,0,315,80,37,3,142,bounce,jar,1,-1,430,0,2,0,glass,2,resonator,1,2,coil=1 magnet=1 glove=3 ufo=1 bolt=1 shield=2 resonator=1
+12,3,384145,Ivo Kade,0,6,0,65,10,4,1,0,The_Iris,0,171,16,9,1,11,scatter,moth,1,-1,116,0,0,0,-,0,-,1,1,twin=1
+12,4,384876,Sora Venn,0,24,3,282,20,9,2,0,Carillon,0,443,112,41,2,142,snub,moth,3,-1,395,0,1,0,jar,1,link,0,2,clover=3 glove=1 ufo=1 bolt=1 magnet=2 time=2 ghost=2
+12,5,385607,Ivo Kade,1,18,2,193,7,6,2,0,Anvil,0,279,32,28,1,167,fire,micro,1,-1,280,0,0,0,jar,1,anchor,0,1,tooth=1 shoe=1 star=1 liner=1 anchor=1
+12,6,386338,Lumi Bell,0,14,1,156,12,1,2,0,Magnetar,0,179,32,19,0,167,scatter,vial,1,-1,214,0,1,0,jar,1,aurora,1,2,fuse=1 ice=1 bolt=2
+12,7,387069,PAX-9,2,43,5,676,33,3,6,1,none,0,521,80,56,3,573,tesla,vial,3,0,631,65,1,0,jar,2,aurora,1,4,ice=3 fuse=3 coil=2 pepper=2 shoe=3 bolt=3 time=2
+12,8,387800,Sora Venn,2,14,1,153,4,3,3,0,The_Binary,0,267,16,15,0,168,swarm,micro,1,-1,283,0,0,0,glass,1,release,1,1,mass=1 wing=1 donut=1 time=1
+12,9,388531,PAX-9,6,29,3,418,13,4,8,0,The_Binary,0,513,96,32,0,433,rocket,micro,1,-1,520,0,0,0,moth,3,leak,2,2,wing=3 twin=2 lens=2 pulse=3 clover=2
+12,10,389262,Lumi Bell,2,10,1,129,4,5,2,0,Carillon,0,186,16,20,0,136,scatter,jar,1,-1,179,0,1,0,glass,1,resonator,0,0,magnet=1 donut=1 coil=1 liner=1
+12,11,389993,Dr. Niko Sen,0,15,1,169,13,2,2,0,Glimmer,0,306,32,19,1,144,tesla,micro,1,-1,265,0,0,0,glass,1,release,0,2,tooth=1 shield=1 star=1
+12,12,390724,Vega Rhee,0,19,2,206,15,4,2,0,Corona,0,373,128,32,1,170,scatter,micro,1,-1,346,0,2,0,glass,2,release,0,2,tooth=2 donut=1 shield=2
+12,13,391455,Mica,0,15,1,152,13,2,2,0,The_Choir,0,197,16,15,0,163,bounce,jar,1,-1,191,0,0,0,vial,1,aurora,0,2,bolt=1 magnet=1 ice=1 time=1
+12,14,392186,Ayla Noor,2,22,2,295,8,3,3,0,Atlas,0,299,0,27,1,250,rail,micro,2,-1,493,0,1,0,jar,1,anchor,0,1,liner=1 wing=2 tooth=3 ufo=1 anchor=1 time=2
+12,15,392917,Ivo Kade,2,13,1,137,4,0,3,0,The_Choir,0,325,16,11,2,59,fire,vial,1,-1,201,0,1,0,micro,1,plasma,0,1,missile=1 fuse=1 pulse=1
+12,16,393648,Sora Venn,3,14,1,141,4,7,3,0,Magnetar,0,276,0,22,1,103,swarm,micro,1,-1,315,0,1,0,glass,1,release,0,0,shoe=1 release=1 tooth=1
+12,17,394379,PAX-9,8,34,4,520,21,5,9,0,Null_vector,0,516,128,34,0,575,disc,vial,2,0,524,0,1,0,moth,3,cavity,1,1,pepper=3 coolant=1 twin=3 clover=3 ice=2 ball=3 lens=2
+12,18,395110,Lumi Bell,2,17,2,207,7,2,3,0,Hoarfrost,0,242,32,23,3,64,scatter,vial,2,-1,324,0,0,0,moth,1,cavity,0,1,ice=1 fuse=1 coolant=1 time=2
+12,19,395841,Dr. Niko Sen,2,23,2,282,8,0,3,0,The_Choir,0,258,48,16,0,317,rocket,vial,2,-1,304,0,1,0,moth,1,cavity,2,1,coolant=1 ice=3 ball=3 twin=1 fuse=2 lens=2
+12,20,396572,Vega Rhee,2,7,1,75,3,7,2,0,Carillon,0,153,0,7,0,88,rail,micro,1,-1,133,0,0,0,moth,1,leak,0,0,pulse=1
+12,21,397303,Mica,2,20,2,233,8,0,3,0,Overtone,0,319,80,33,1,104,bounce,micro,1,-1,315,0,2,0,jar,2,anchor,2,1,mass=1 star=1 tooth=3 anchor=1 pulse=1
+12,22,398034,Ayla Noor,3,18,2,211,7,2,4,0,Anvil,0,240,0,21,1,163,rail,jar,1,-1,331,0,1,0,moth,2,link,2,1,coil=1 clover=1 magnet=1 twin=2 ball=2
+12,23,398765,Ivo Kade,3,10,1,104,4,4,3,0,Carillon,0,168,16,13,0,127,scatter,moth,1,-1,173,0,0,0,jar,1,link,0,0,twin=1
+12,24,399496,Sora Venn,3,22,2,275,8,7,4,0,The_Choir,0,350,80,41,0,304,spinner,glass,1,-1,548,0,0,0,micro,1,release,1,1,shield=1 mint=3 shoe=1 wing=1 donut=2 pulse=2
+12,25,400227,PAX-9,9,21,2,265,8,2,10,0,Hoarfrost,1,374,32,31,2,73,disc,glass,1,-1,379,0,1,0,micro,1,release,0,1,tooth=1 wing=1 mint=2 star=2 shoe=2
+12,26,400958,Lumi Bell,3,14,1,165,4,6,3,0,Magnetar,0,225,16,23,2,52,syrup,vial,1,-1,254,0,1,0,glass,1,quench,0,0,ice=1 donut=1 fuse=2
+12,27,401689,Dr. Niko Sen,3,30,3,448,14,6,4,0,Magnetar,0,574,176,47,3,220,tesla,moth,2,-1,468,0,0,0,jar,2,link,1,1,clover=3 lens=1 steady=3 ghost=3 ball=2 coil=2 twin=2
+12,28,402420,Vega Rhee,2,18,2,205,7,4,3,0,Corona,0,250,48,24,1,148,rail,vial,2,-1,319,0,0,0,micro,1,plasma,1,1,steady=1 mass=1 missile=1 fuse=1 ice=2 coolant=2
+12,29,403151,Mica,3,14,1,145,4,4,3,0,The_Binary,0,210,16,23,0,159,fire,micro,1,-1,207,0,1,0,glass,1,release,1,0,tooth=2 mint=1
+12,30,403882,Ayla Noor,4,15,1,166,5,7,4,0,The_Choir,0,274,32,19,3,11,bounce,moth,1,-1,261,0,1,0,vial,1,cavity,0,0,twin=2 clover=2
+12,31,404613,Ivo Kade,3,7,0,75,2,6,3,0,The_Iris,0,162,32,5,0,73,scatter,glass,1,-1,139,0,0,0,-,0,-,0,0,mint=1
+12,32,405344,Sora Venn,4,23,2,307,8,3,5,0,Magnetar,0,384,32,25,3,95,spinner,vial,1,-1,494,0,0,0,jar,2,aurora,0,1,liner=1 time=1 fuse=3 glove=1 ufo=1 aurora=1 steady=2

@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Parallax Protocol — Free sci-fi FPS roguelite</title>
+<meta name="description" content="Fight through a collapsing orbital lab in a free first-person roguelite. Play solo or in two-player LAN co-op on Windows.">
+<meta name="theme-color" content="#070f23">
+<meta property="og:image" content="https://raw.githubusercontent.com/till-tus/parallax-protocol/main/docs/social-preview.jpg">
+<link rel="icon" href="media/icon.svg">
+<link rel="stylesheet" href="style.css">
+<script defer src="page.js"></script>
+</head>
+<body>
+<svg aria-hidden="true" width="0" height="0" style="position:absolute">
+<defs>
+<symbol id="mark" viewBox="0 0 90 60">
+<g stroke="currentColor" fill="none" stroke-width="3"><path d="M19 48 45 5 71 48H19Z"/><ellipse cx="45" cy="38" rx="42" ry="8" transform="rotate(-6 45 38)"/></g>
+<path fill="currentColor" d="M35 37 45 20 55 37Z M40 52h10l-5 6z"/><circle fill="white" cx="76" cy="29" r="3"/>
+</symbol>
+<symbol id="title" viewBox="0 0 560 57">
+<path fill="none" stroke="currentColor" stroke-width="10" stroke-linejoin="round" d="M4 6H58a13 13 0 0 1 0 26H21L4 54 M77 54 115 6 153 54 M171 6H224a13 13 0 0 1 0 26h-43v23 M209 32l26 22 M247 54 285 6 323 54 M339 1v49h47 M400 1v49h44 M453 54 488 6 523 54" />
+</symbol>
+<symbol id="word" viewBox="0 0 602 58">
+<use href="#title" width="560" height="57" transform="scale(.97 1)"/>
+<path stroke="currentColor" stroke-width="10" d="m520 4 72 50m0-50-72 50"/>
+</symbol>
+<symbol id="win" viewBox="0 0 24 24"><path fill="currentColor" d="M1 4l9-1.3V11H1zm11-1.6L23 1v10H12zM1 13h9v8.3L1 20zm11 0h11v10l-11-1.6z"/></symbol>
+</defs>
+</svg>
+<main>
+<section class="hero" id="home">
+<div class="art"></div>
+<div class="stars"></div>
+<header>
+<a class="brand" href="#home" aria-label="Parallax Protocol home"><svg><use href="#mark"/></svg><span>Parallax<br>Protocol</span></a>
+<i></i>
+<nav><a href="#game">Game</a><a href="#sectors">Sectors</a><a href="#faq">FAQ</a></nav>
+<i></i>
+<a class="source" href="https://github.com/till-tus/parallax-protocol">GitHub <b>↗</b></a>
+</header>
+<div class="intro">
+<h1 aria-label="Parallax Protocol"><svg aria-hidden="true"><use href="#word"/></svg><span>Protocol</span></h1>
+<p>Fight through a collapsing observatory in a sci-fi FPS roguelite for solo play and two-player LAN co-op.</p>
+<div class="actions">
+<a class="download" href="https://github.com/till-tus/parallax-protocol/releases/latest/download/Parallax.Protocol.exe"><svg><use href="#win"/></svg>Download for Windows</a>
+<button class="watch"><span class="play"></span>Watch trailer</button>
+</div>
+</div>
+<svg class="orbit" viewBox="0 0 1440 150" preserveAspectRatio="none" aria-hidden="true">
+<g stroke="currentColor" stroke-width=".8" fill="none"><path d="M-50 37Q250 190 557 82T1480 50"/><path d="M-10 89Q195 162 521 97T1112 98T1460 68"/><ellipse cx="720" cy="157" rx="190" ry="106"/><circle cx="720" cy="51" r="14"/><circle cx="720" cy="51" r="20" stroke-dasharray="3 5"/></g>
+<g fill="currentColor"><circle cx="720" cy="51" r="4"/><circle cx="557" cy="82" r="3"/><circle cx="245" cy="125" r="3"/><circle cx="1112" cy="98" r="3"/></g>
+</svg>
+<a class="scroll" href="#game">Scroll<span></span></a>
+</section>
+<section id="game" class="film">
+<img src="media/poster.webp" alt="First-person combat in the electromagnetism lab">
+<div class="filmtext"><small>Game</small><h2>Gameplay <br>trailer</h2><a href="https://raw.githubusercontent.com/till-tus/parallax-protocol/main/docs/trailer/parallax-protocol.mp4">Full HD • 1080p60 ↗</a></div>
+<button class="play" aria-label="Play gameplay trailer"></button>
+<time datetime="PT20S">00:20</time>
+</section>
+<section id="sectors" class="block">
+<div class="copy" aria-live="polite">
+<small>Sector <span id="counter">01 / 06</span></small>
+<h2 id="name">Optics</h2>
+<p id="info">Fire at the prism to unleash a sustained beam. Change your angle and shoot again to steer it through the room.</p>
+<div class="arrows"><button aria-label="Previous sector">←</button><button aria-label="Next sector">→</button></div>
+</div>
+<div class="gallery">
+<img id="scene" src="media/sector0.webp" alt="Optics lab">
+<div id="tabs" aria-label="Choose a sector"></div>
+</div>
+</section>
+<section id="faq" class="block">
+<div><small>FAQ</small><h2>Common<br>questions</h2></div>
+<div class="questions">
+<details><summary>Is the game free?</summary><p>Yes. The Windows build is free, with no account, installer or online connection required for solo play.</p></details>
+<details><summary>What do I need to play?</summary><p>A 64-bit Windows PC with Vulkan or Direct3D 12 support. Download the executable and run it. The build is unsigned. You can also <a href="https://github.com/till-tus/parallax-protocol#build-from-source">inspect the source and build it in Godot 4.5.1</a>.</p></details>
+<details><summary>How does co-op work?</summary><p>Use two PCs on the same local network with matching game versions. One player hosts, the other joins. Each specialist gets their own weapons and upgrades. <a href="https://github.com/till-tus/parallax-protocol#two-player-lan-co-op">Read the LAN guide ↗</a></p></details>
+<details><summary>Can I make my own version?</summary><p>Please do. This is a personal project made entirely with AI, including the original art, code and sound. The original work is dedicated to the public domain under CC0. <a href="https://github.com/till-tus/parallax-protocol#license">Third-party licenses still apply.</a></p></details>
+</div>
+</section>
+</main>
+<footer><svg><use href="#mark"/></svg>
+<a class="download" href="https://github.com/till-tus/parallax-protocol/releases/latest/download/Parallax.Protocol.exe"><svg><use href="#win"/></svg>Download for Windows</a>
+<div><a href="https://github.com/till-tus/parallax-protocol/releases/latest">Release notes</a> · <a href="https://github.com/till-tus/parallax-protocol/issues">Report a bug</a> · <a href="#home">Back to top ↑</a></div></footer>
+<dialog aria-label="Gameplay trailer"><button aria-label="Close trailer">×</button><video controls playsinline preload="none" poster="media/poster.webp" src="media/trailer.mp4"></video></dialog>
+</body></html>

@@ -6,6 +6,8 @@
 
 A first-person roguelite for one player or two over LAN. Pick a specialist, grab two guns and fight your way through an observatory where the experiments are still running. Shoot a prism to split a beam, switch a magnet's polarity or turn an ice wall into a cloud of steam.
 
+[**Watch the 20-second trailer**](https://raw.githubusercontent.com/till-tus/parallax-protocol/main/docs/trailer/parallax-protocol-web.mp4) · [Full HD trailer (1080p60)](https://raw.githubusercontent.com/till-tus/parallax-protocol/main/docs/trailer/parallax-protocol.mp4)
+
 [**Download the Windows build**](https://github.com/till-tus/parallax-protocol/releases/latest) · [Build from source](#build-from-source) · [Controls](#default-controls) · [LAN co-op](#two-player-lan-co-op) · [Saves](#routes-and-saves)
 
 <p align="center">

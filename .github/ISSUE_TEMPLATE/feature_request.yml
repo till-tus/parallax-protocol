@@ -1,0 +1,19 @@
+name: Feature request
+description: Suggest a change inspired by your time with the game.
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: "Ideas are welcome. There's no promised timeline. If you want to make it happen yourself, feel free to fork the game."
+  - type: textarea
+    id: experience
+    attributes:
+      label: What happened in the game that gave you this idea?
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: What would you change, and how would it improve the game?
+    validations:
+      required: true

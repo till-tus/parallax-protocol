@@ -19,6 +19,12 @@ This is a personal project first and foremost. I wanted a game I'd have fun play
 
 I get it if you'd rather skip an unsigned executable from a stranger. Feel free to have an agent read through the source, review it yourself and [build your own copy](#build-from-source). You can also play straight from the Godot editor.
 
+## Want to change something?
+
+Issues are always welcome, and so are AI-assisted contributions. Please play the game first. I merge what I want, when I want, with no promise of a reply or a timeline. If you really want a change, **make it in your own fork** so you can play it on your schedule.
+
+[Report a bug or suggest a feature](https://github.com/till-tus/parallax-protocol/issues/new/choose) · [Contributing](CONTRIBUTING.md) · [Report a security issue privately](SECURITY.md)
+
 ## Play on Windows
 
 Download the executable under **Assets** on the [latest release](https://github.com/till-tus/parallax-protocol/releases/latest). Run it on a Windows PC with Vulkan or Direct3D 12 support. Vulkan is the default. If Windows repeatedly cannot present a Vulkan frame at launch, the game restarts once on Direct3D 12 before loading a profile. To choose Direct3D yourself, pass `--rendering-driver d3d12` on the command line. The native executable contains the game, assets and engine. Solo play is offline. LAN co-op needs two PCs on the same local network. Neither mode requires an account, installation or a separate editor. Share just the EXE or a ZIP containing it. Choose **Licenses** at the bottom right of the title screen to read the full notices. To update, close the game and replace the old EXE with the new one. Saves and settings stay in AppData. Run one copy per PC.

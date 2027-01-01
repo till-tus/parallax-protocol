@@ -52,6 +52,12 @@ func start():
 		position_camera(Y*10.4-forward*16.+side*2.,center+forward*3.)
 		await shoot(shape+"_top")
 		if shape=="bridge":
+			var panels=0
+			for child in m.world.stage.plinth.find_children("*","MeshInstance3D",true,false):
+				if child.material_override!=m.world.stage.floor_material:continue
+				expect((child.layers & m.world.stage.Discharge.FieldMark.DECK_LAYER)!=0,"bridge deck receives projected fields")
+				panels+=1
+			expect(panels>=3,"separate deck panels around open shafts")
 			position_camera(Y*1.6-forward*5.,Y*.1+side*7.)
 			await shoot("bridge_rail")
 		if shape=="warehouse":
@@ -83,11 +89,21 @@ func start():
 			position_camera(g.eye(),f.p)
 			await shoot("beam_sight")
 		if zone in [1,2]:
+			var mark=m.world.stage.discharges[f.index].imprint
+			expect(mark is Decal and mark.is_visible_in_tree() and not mark.reversed,"initial polarity")
+			var initial=mark.last_frame
+			var stamp=mark.texture_emission
 			g.Laws.trigger(g,a.fixtures[1-f.index] if zone==2 else f,g.dir)
 			for i in 20:
 				g.Laws.tick(g,1./60.)
 				m.world.render(1./60.,false,1.)
 			await shoot("switch"+str(zone))
+			expect(mark.last_frame!=initial and mark.reversed,"reversed field")
+			expect(mark.texture_emission==stamp and stamp is DrawableTexture2D,"reuse decal texture")
+			m.world.flashes=false
+			m.world.render(.03,false,0.)
+			expect(mark.emission_energy<.5 and mark.last_frame==0,"quiet field markings")
+			m.world.flashes=true
 		for i in 97:g.Laws.tick(g,.06)
 		m.world.render(.03,false,0.)
 		expect(not m.world.stage.discharges[f.index].visible,"retired "+str(zone))

@@ -62,7 +62,9 @@ static func setup(root:Node,zone:int=0,model:bool=false,quality:int=2) -> WorldE
 		env.ssil_radius=4.18
 		env.ssil_normal_rejection=.76
 		env.ssr_enabled=quality>=2
-		env.ssr_max_steps=63
+		# Godot's hierarchical reflection pass operates on half-resolution
+		# depth. Short lab sight lines do not need a long ray march.
+		env.ssr_max_steps=48
 		env.ssr_fade_in=0.18
 		env.ssr_fade_out=1.32
 		env.ssr_depth_tolerance=0.24
@@ -77,6 +79,7 @@ static func setup(root:Node,zone:int=0,model:bool=false,quality:int=2) -> WorldE
 	var sun=direction(root,Vector3(-48,-124,0) if not model else Vector3(-44,-36,0),key_color,1.945 if model else [4.293,2.594,3.319,2.628,2.968,2.449][zone])
 	sun.name="KeyLight"
 	sun.shadow_enabled=quality>=1
+	sun.shadow_contact_shadows_allow=not model and quality==2
 	sun.shadow_bias=0.027
 	sun.shadow_normal_bias=0.56
 	# Balanced keeps the filtered dynamic shadow without a second blocker
@@ -101,6 +104,7 @@ static func setup(root:Node,zone:int=0,model:bool=false,quality:int=2) -> WorldE
 
 static func direction(root:Node,rot:Vector3,c:String,energy:float) -> DirectionalLight3D:
 	var l=DirectionalLight3D.new()
+	l.shadow_contact_shadows_allow=false
 	l.rotation_degrees=rot
 	l.light_color=Color(c)
 	l.light_energy=energy

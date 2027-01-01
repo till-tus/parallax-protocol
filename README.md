@@ -1,7 +1,7 @@
 # Parallax Protocol
 
 [![Windows x64](https://img.shields.io/badge/Windows_x64-Download-1264a3)](https://github.com/till-tus/parallax-protocol/releases/latest)
-[![Godot 4.5.1](https://img.shields.io/badge/Godot-4.5.1-478cbf)](#build-from-source)
+[![Godot 4.8](https://img.shields.io/badge/Godot-4.8-478cbf)](#build-from-source)
 [![CC0 1.0](https://img.shields.io/badge/CC0-1.0-f9b64d)](#license)
 
 A first-person roguelite for one player or two over LAN. Pick a specialist, grab two guns and fight your way through an observatory where the experiments are still running. Shoot a prism to split a beam, switch a magnet's polarity or turn an ice wall into a cloud of steam.
@@ -125,17 +125,19 @@ The magazine is displayed on the weapon. Hold fire to keep shooting. Empty magaz
 | Inspect held weapon | Hold I | Hold right stick button |
 | Pause or resume | Esc | Start |
 
-Menus accept the mouse, arrow keys or WASD, Enter or Space to activate, Esc to return and Tab or Shift+Tab to cycle. On controller use the stick or D-pad, A to select and B to return. Shoulder buttons cycle targets. Highlight an item in the loadout, shop, guide or records to inspect it. Weapon trades, charm exchanges and finding replacements show what you would give up before you commit. **F1** opens the guide from the title, a room, pause or map. **F11** toggles fullscreen.
+Menus accept the mouse, arrow keys or WASD, Enter or Space to activate, Esc to return and Tab or Shift+Tab to cycle. On controller use the stick or D-pad, A to select and B to return. Shoulder buttons cycle targets. Highlight an item in the loadout, shop, guide or records to inspect it. Weapon trades, charm exchanges and finding replacements show what you would give up before you commit. **F1** opens the guide from the title, a room, pause or map. Use **F11** or **Alt+Enter** to toggle fullscreen.
 
 Adjust **Field of view (FOV)** in **Settings → Gameplay** or **Settings → Display**, including while paused. Both sliders change the same setting. The default is 72° vertical, adjustable from 50° to 110° in one-degree steps. The setting shows the horizontal equivalent for your window. **Weapon scale** is independent.
 
-For native 1440p on a 2560 × 1440 display, press **F11** and choose **Cinematic** with **Preset scale** in **Settings → Display**. Initial shader compilation can take several seconds on a new graphics driver.
+For native 1440p on a 2560 × 1440 display, press **F11** and choose **Cinematic** with **Preset scale** in **Settings → Display**. Cinematic adds contact shadows and animated floor markings that show the direction of magnetic fields and changes in temperature. Cinematic and Balanced trace the paths of returning or guided shots. Initial shader compilation can take several seconds on a new graphics driver.
+
+**HDR** is off by default. Choose **HDR auto** in **Settings → Display** to use it when the screen and Windows support it. The button reads **HDR active** when HDR output is running.
 
 Use **FPS limit** to choose 30–360 FPS. Drag fully left for **Uncapped**, press Left or Right for single-frame steps, or confirm to cycle common limits. Vertical sync still applies. Turn it off when measuring uncapped performance. The separate background option limits rendering to 30 FPS when the game loses focus and restores your setting when you return.
 
 On an older graphics card, try **Balanced** at 1920 × 1080 with a **60 FPS** limit. If fights dip below 60, change **Preset scale** to **FSR 85%**, then **FSR 70%** to reduce the room resolution while keeping the weapon display and HUD sharp. **Economy** also simplifies lighting. Existing profiles keep their quality and sync settings. Both players can choose different graphics options.
 
-To check a PC, extract the ZIP, close the game and run **Benchmark 1080p.cmd**. Pick a mode and let all seven scenes finish. The report beside the EXE lists average FPS, 5% lows and 1% lows for six local co-op fights and a separate late solo wave. The benchmark uses Direct3D 12 and a temporary in-memory profile.
+Close the game and run **Benchmark 1440p.cmd** beside the EXE. It runs one uncapped 2560 × 1440 Cinematic replay on Direct3D 12. **Benchmark 1440p.txt** lists average FPS, 5% lows and 1% lows for six local co-op fights and a separate solo fight on wave 34. Your profile stays untouched.
 
 Use **Settings → Remap controls** for keyboard, mouse and controller actions. Assigning an occupied input swaps it when both actions support the new bindings. The wheel is a momentary input. Assigning a direction overrides its default swap. Esc, F1, F11 and Start stay reserved. You can swap the sticks in Gameplay, adjust sensitivity and motion, turn off the ability keys and experiment tips, or choose another reticle. Sound has separate voice, music, weapon, enemy, interface, ambience, all-effects and master levels. Display includes three interface sizes, weapon flash control and graphics quality.
 
@@ -152,21 +154,24 @@ If a gameplay frame takes half a second or longer, the game records the timing, 
 
 ## Build from source
 
-Clone this repository or extract the source ZIP from the release. Open [project.godot](project.godot) in the standard Windows x64 Godot **4.5.1** editor and use **Run Project**. Gameplay lives under [game](game), the procedural models, lighting and shaders under [world](world), and the HUD and menus under [ui](ui). Runtime art and audio are in [assets](assets). The project already contains the imported source media. The editing utilities that prepared raw recording takes are optional and are not part of the build.
+Clone this repository or extract the source ZIP from the release. Open [project.godot](project.godot) in the standard Windows x64 Godot **4.8** editor and use **Run Project**. Gameplay lives under [game](game), the procedural models, lighting and shaders under [world](world), and the HUD and menus under [ui](ui). Runtime art and audio are in [assets](assets). The project already contains the imported source media. The editing utilities that prepared raw recording takes are optional and are not part of the build.
 
 The title screen and LAN co-op use the same eight skinned models. See the [crew authoring guide](tools/crew/README.md) to edit the models or inspect a pose.
 
-Install the matching Windows release export template. For a new version, bump `config/version` under `[application]` in `project.godot`. Use the same version with a fourth numeric component for `application/product_version` and `application/file_version` in `export_presets.cfg`. LAN peers check the project version when connecting. For an exact release rebuild, keep the tagged version. Run the following in PowerShell from the project root, pointing `$godot` at your downloaded console executable. This replaces the executable in `dist`.
+Install the matching Windows release export template. Before each Windows export, bump `config/version` under `[application]` in `project.godot`. Use the same version with a fourth numeric component for `application/product_version` and `application/file_version` in `export_presets.cfg`. LAN peers check the project version when connecting. Run the following in PowerShell from the project root, pointing `$godot` at your downloaded console executable. This replaces the executable in `dist`.
 
 ```powershell
-$godot = '.\.tools\Godot_v4.5.1-stable_win64_console.exe'
+$godot = '.\.tools\Godot_v4.8-stable_win64_console.exe'
 New-Item -ItemType Directory -Force -Path .work, dist | Out-Null
 & $godot --path . --headless --import --log-file .work/import.log
 & $godot --path . --headless --log-file .work/notices.log --script res://tools/licenses.gd
 & $godot --path . --rendering-driver vulkan --audio-driver Dummy --log-file .work/export.log --export-release "Windows Desktop" "dist/Parallax Protocol.exe"
+python tools/frametimes.py --make-kit
 ```
 
-The export command runs the shader baker with an active graphics device. The shipped project still selects Vulkan at launch. The [Windows preset](export_presets.cfg) embeds the pack, uses the [project icon](assets/icon.svg) and excludes tests, authoring tools, builds and documentation. See [Godot's Windows icon instructions](https://docs.godotengine.org/en/4.5/tutorials/export/changing_application_icon_for_windows.html) for the export settings. The local build is unsigned.
+The optional final command places the standalone benchmark launcher beside the EXE. For a single 1440p replay with frame timings in `.work`, run `python tools/frametimes.py`.
+
+The export command runs the shader baker with an active graphics device. The shipped project still selects Vulkan at launch. The [Windows preset](export_presets.cfg) embeds the pack, uses the [project icon](assets/icon.svg) and excludes tests, authoring tools, builds and documentation. See [Godot's Windows icon instructions](https://docs.godotengine.org/en/4.8/tutorials/export/changing_application_icon_for_windows.html) for the export settings. The local build is unsigned.
 
 ### LAN verification
 

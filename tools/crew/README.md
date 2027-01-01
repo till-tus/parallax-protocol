@@ -8,7 +8,7 @@ Python 3 and NumPy are enough to rebuild the assets. The artist sources live her
 
 ```powershell
 python tools/crew/build.py ayla --preview
-& .\.tools\Godot_v4.5.1-stable_win64_console.exe --path . --windowed --resolution 960x960 --position "-3400,-2100" --audio-driver Dummy --disable-vsync --quit-after 180 --script res://tests/crew_view.gd -- ayla
+& .\.tools\Godot_v4.8-stable_win64_console.exe --path . --windowed --resolution 960x960 --position "-3400,-2100" --audio-driver Dummy --disable-vsync --quit-after 180 --script res://tests/crew_view.gd -- ayla
 ```
 
 The first command writes a temporary GLB in `.work`. The second loads the file directly into the Godot review scene and captures `.work/ayla_face.png`, `ayla_eyes.png`, `ayla_portrait.png`, `ayla_front.png`, `ayla_back.png`, `ayla_run.png`, `ayla_grip.png` and `ayla_down.png`. Pass `--quick` after the name for just the first three images. Use `fit` as the name to see a neutral fitting model. Use `--imported` after a specialist's name to check the imported asset.

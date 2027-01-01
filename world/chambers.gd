@@ -3,6 +3,7 @@ extends RefCounted
 # These parts live in unscaled simulation space. Reuse the station's
 # finishes, floor shader and static batches, including on the cut deck.
 const K=preload("res://world/kit.gd")
+const FieldMark=preload("res://world/field_mark.gd")
 const X=Vector3.RIGHT
 const Y=Vector3.UP
 const Z=Vector3.BACK
@@ -13,6 +14,7 @@ static func tile(n,mat,x:float,z:float,w:float,d:float):
 	var mesh=PlaneMesh.new()
 	mesh.size=Vector2(w,d)
 	var part=K.inst(n,mesh,Vector3(x,0,z),mat)
+	part.layers|=FieldMark.DECK_LAYER
 	part.cast_shadow=GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
 
 static func bridge(deck):

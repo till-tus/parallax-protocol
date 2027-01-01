@@ -1,6 +1,6 @@
 PARALLAX PROTOCOL   /   THIRD-PARTY NOTICES
 
-Godot Engine 4.5.1-stable (official)
+Godot Engine 4.8-stable (official)
 https://godotengine.org/license/
 
 Copyright (c) 2014-present Godot Engine contributors (see AUTHORS.md).
@@ -33,10 +33,6 @@ Godot Engine
   2014-present, Godot Engine contributors
   2007-2014, Juan Linietsky, Ariel Manzur
 
-Godot Engine logo
-  License: CC-BY-4.0
-  2017, Andrea Calabró
-
 Bullet Continuous Collision Detection and Physics Library
   License: Expat and Zlib
   2011, Ole Kniemeyer, MAXON, www.maxon.net
@@ -50,6 +46,14 @@ Bullet Continuous Collision Detection and Physics Library
   2007, Starbreeze Studios
   2014-present, Godot Engine contributors
   2007-2014, Juan Linietsky, Ariel Manzur
+
+Linux AppStream Metadata File
+  License: CC0-1.0
+  2017-2022, Rémi Verschelde
+
+Godot Engine logo
+  License: CC-BY-4.0
+  2017, Andrea Calabró
 
 Betsy
   License: Expat
@@ -79,8 +83,7 @@ Joint Non-Local Means (JNLM) denoiser
 
 The Android Open Source Project
   License: Apache-2.0
-  2008-2016, The Android Open Source Project
-  2002, Google, Inc.
+  2016-2020, The Android Open Source Project
 
 ProcessPhoenix
   License: Apache-2.0
@@ -91,6 +94,10 @@ Robert Penner's Easing Functions
   2001, Robert Penner
   2014-present, Godot Engine contributors
   2007-2014, Juan Linietsky, Ariel Manzur
+
+CozyCubeGames' trail and lines plugin
+  License: Expat
+  2024, CozyCubeGames
 
 NVidia's FXAA 3.11, simplified by Simon Rodriguez
   License: BSD-3-clause and Expat
@@ -135,7 +142,7 @@ Arm ASTC Encoder
 
 Basis Universal
   License: Apache-2.0
-  2019-2024, Binomial LLC.
+  2019-2025, Binomial LLC.
 
 Brotli
   License: Expat
@@ -156,7 +163,7 @@ Convection Texture Tools Stand-Alone Kernels
 
 D3D12 Memory Allocator
   License: Expat
-  2019-2022 Advanced Micro Devices, Inc.
+  2019-2026, Advanced Micro Devices, Inc.
 
 DirectX Headers
   License: Expat
@@ -165,6 +172,10 @@ DirectX Headers
 doctest
   License: Expat
   2016-2023, Viktor Kirilov
+
+dr_libs
+  License: Unlicense or MIT-0
+  2020, David Reid
 
 Embree
   License: Apache-2.0
@@ -176,11 +187,15 @@ ENet
 
 etcpak
   License: BSD-3-clause
-  2013-2022, Bartosz Taudul
+  2013-2026, Bartosz Taudul
 
 DroidSans font
   License: Apache-2.0
   2008, The Android Open Source Project
+
+Inter font
+  License: OFL-1.1
+  2016, The Inter Project Authors
 
 JetBrains Mono font
   License: OFL-1.1
@@ -190,13 +205,21 @@ Noto Sans font
   License: OFL-1.1
   2012, Google Inc.
 
+Open Sans font
+  License: OFL-1.1
+  2020, The Open Sans Project Authors
+
 Vazirmatn font
   License: OFL-1.1
   2015, The Vazirmatn Project Authors.
 
 The FreeType Project
   License: FTL
-  1996-2023, David Turner, Robert Wilhelm, and Werner Lemberg.
+  1996-2026, David Turner, Robert Wilhelm, and Werner Lemberg.
+
+GamepadMotionHelpers
+  License: Expat
+  2020-2023, Julian "Jibb" Smart
 
 glad
   License: CC0-1.0 and Apache-2.0
@@ -240,7 +263,7 @@ HarfBuzz text shaping library
 
 International Components for Unicode
   License: Unicode
-  2016-2024, Unicode, Inc.
+  1991-2026, Unicode, Inc.
 
 libbacktrace
   License: BSD-3-clause
@@ -248,7 +271,7 @@ libbacktrace
 
 libjpeg-turbo
   License: BSD-3-clause and IJG
-  2009-2024, D. R. Commander
+  2009-2025, D. R. Commander
   2015, Viktor Szathmáry.
   1991-2020, Thomas G. Lane, Guido Vollbeding
 
@@ -261,12 +284,12 @@ OggVorbis
   License: BSD-3-clause
   2002, Xiph.org Foundation
   License: BSD-3-clause
-  2002-2015, Xiph.org Foundation
+  2002-2020, Xiph.org Foundation
 
 libpng
   License: Zlib
-  1995-2025, The PNG Reference Library Authors.
-  2018-2025, Cosmin Truta.
+  1995-2026, The PNG Reference Library Authors.
+  2018-2026, Cosmin Truta.
   2000-2002, 2004, 2006-2018 Glenn Randers-Pehrson.
   1996-1997, Andreas Dilger.
   1995-1996, Guy Eric Schalnat, Group 42, Inc.
@@ -281,7 +304,7 @@ WebP codec
 
 Manifold
   License: Apache-2.0
-  2020-2025, The Manifold Authors
+  2020-2026, The Manifold Authors
 
 Mbed TLS
   License: Apache-2.0
@@ -289,15 +312,15 @@ Mbed TLS
 
 meshoptimizer
   License: Expat
-  2016-2024, Arseny Kapoulkine
+  2016-2026, Arseny Kapoulkine
+
+metal-cpp
+  License: Apache-2.0
+  2024, Apple Inc.
 
 mingw-std-threads
   License: BSD-2-clause
   2016, Mega Limited
-
-MiniMP3
-  License: CC0-1.0
-  lieff
 
 MiniUPnP Project
   License: BSD-3-clause
@@ -305,12 +328,12 @@ MiniUPnP Project
 
 MiniZip
   License: Zlib
-  1998-2010, Gilles Vollant
+  1998-2026, Gilles Vollant
   2007-2008, Even Rouault
   2009-2010, Mathias Svensson
 
 bcdec
-  License: Expat
+  License: Unlicense or Expat
   2022, Sergii Kudlai
 
 Fast Filtering of Reflection Probes
@@ -328,10 +351,6 @@ FastNoise Lite
 libjingle
   License: BSD-3-clause
   2012-2013, Google Inc.
-
-Tangent Space Normal Maps implementation
-  License: Zlib
-  2011, Morten S. Mikkelsen
 
 NVIDIA NVAPI (minimal excerpt)
   License: Expat
@@ -354,7 +373,7 @@ Quite OK Audio Format
   2023, Dominic Szablewski
 
 r128 library
-  License: public-domain or Unlicense
+  License: Unlicense
   Alan Hickman
 
 SMAZ
@@ -362,11 +381,11 @@ SMAZ
   2006-2009, Salvatore Sanfilippo
 
 SMOL-V
-  License: public-domain or Unlicense or Expat
+  License: Unlicense or Expat
   2016-2024, Aras Pranckevicius
 
 stb libraries
-  License: public-domain or Unlicense or Expat
+  License: Unlicense or Expat
   Sean Barrett
 
 YUV2RGB
@@ -377,14 +396,23 @@ Multi-channel signed distance field generator
   License: Expat
   2014-2025, Viktor Chlumsky
 
+OffsetAllocator
+  License: Expat
+  2023, Sebastian Aaltonen
+
 OpenXR Loader
   License: Apache-2.0
-  2020-2025, The Khronos Group Inc.
+  2020-2026, The Khronos Group Inc.
 
 PCRE2
   License: BSD-3-clause
-  1997-2024, University of Cambridge
+  1997-2007, University of Cambridge
+  2007-2024, Philip Hazel
   2009-2024, Zoltan Herczeg
+
+re-spirv
+  License: Expat
+  2024, renderbag and contributors
 
 Recast
   License: Zlib
@@ -396,15 +424,19 @@ RVO2
 
 SDL
   License: Zlib
-  1997-2025, Sam Lantinga
+  1997-2026, Sam Lantinga
 
 hidapi
-  License: BSD-3-Clause
+  License: BSD-3-clause
   2010, Alan Ott, Signal 11 Software
 
 SPIRV-Cross
   License: Apache-2.0 or Expat
   2015-2021, Arm Limited
+
+SPIRV-Headers
+  License: Expat
+  2015-2024, The Khronos Group Inc.
 
 SPIRV-Reflect
   License: Apache-2.0
@@ -416,7 +448,7 @@ Swappy
 
 ThorVG
   License: Expat
-  2020-2024, The ThorVG Project
+  2020-2026, The ThorVG Project
 
 TinyEXR
   License: BSD-3-clause
@@ -434,17 +466,17 @@ V-HACD
 
 volk
   License: Expat
-  2018-2024, Arseny Kapoulkine
+  2018-2025, Arseny Kapoulkine
 
 Vulkan Headers
   License: Apache-2.0
-  2014-2024, The Khronos Group Inc.
-  2014-2024, Valve Corporation
-  2014-2024, LunarG, Inc.
+  2015-2025, The Khronos Group Inc.
+  2015-2025, Valve Corporation
+  2015-2025, LunarG, Inc.
 
 Vulkan Memory Allocator
   License: Expat
-  2017-2024, Advanced Micro Devices, Inc.
+  2017-2025, Advanced Micro Devices, Inc.
 
 Wayland core protocol
   License: Expat
@@ -464,6 +496,11 @@ Wayland protocols
   2014-2015, Collabora, Ltd.
   2015, Red Hat Inc.
 
+Mesa Wayland protocols
+  License: X11
+  2008-2011, Kristian Høgsberg
+  2010-2011, Intel Corporation
+
 Wslay
   License: Expat
   2011, 2012, 2015, Tatsuhiro Tsujikawa
@@ -476,7 +513,7 @@ xatlas
 
 zlib
   License: Zlib
-  1995-2024, Jean-loup Gailly and Mark Adler
+  1995-2026, Jean-loup Gailly and Mark Adler
 
 Zstandard
   License: BSD-3-clause
@@ -1372,9 +1409,9 @@ FTL
 The FreeType Project LICENSE
 ----------------------------
 
-2000-Feb-08
+2006-Jan-27
 
-Copyright 1996-2000 by
+Copyright 1996-2002, 2006 by
 David Turner, Robert Wilhelm, and Werner Lemberg
 
 
@@ -1412,6 +1449,19 @@ We  specifically  permit  and  encourage  the  inclusion  of  this
 software, with  or without modifications,  in commercial products.
 We  disclaim  all warranties  covering  The  FreeType Project  and
 assume no liability related to The FreeType Project.
+
+
+Finally,  many  people  asked  us  for  a  preferred  form  for  a
+credit/disclaimer to use in compliance with this license.  We thus
+encourage you to use the following text:
+
+"""
+Portions of this software are copyright Â© <year> The FreeType
+Project (https://freetype.org).  All rights reserved.
+"""
+
+Please replace <year> with the value from the FreeType version you
+actually use.
 
 
 Legal Terms
@@ -1464,12 +1514,12 @@ forms)  and  derivative works  thereof  for  any  purpose; and  to
 authorize others  to exercise  some or all  of the  rights granted
 herein, subject to the following conditions:
 
-o Redistribution  of source code  must retain this  license file
-(`LICENSE.TXT') unaltered; any additions, deletions or changes
-to   the  original   files  must   be  clearly   indicated  in
-accompanying  documentation.   The  copyright notices  of  the
-unaltered, original  files must be preserved in  all copies of
-source files.
+o Redistribution of  source code  must retain this  license file
+(`FTL.TXT') unaltered; any  additions, deletions or changes to
+the original  files must be clearly  indicated in accompanying
+documentation.   The  copyright   notices  of  the  unaltered,
+original  files must  be  preserved in  all  copies of  source
+files.
 
 o Redistribution in binary form must provide a  disclaimer  that
 states  that  the software is based in part of the work of the
@@ -1507,29 +1557,21 @@ of this license.
 
 There are two mailing lists related to FreeType:
 
-o freetype@freetype.org
+o freetype@nongnu.org
 
 Discusses general use and applications of FreeType, as well as
 future and  wanted additions to the  library and distribution.
 If  you are looking  for support,  start in  this list  if you
 haven't found anything to help you in the documentation.
 
-o devel@freetype.org
+o freetype-devel@nongnu.org
 
 Discusses bugs,  as well  as engine internals,  design issues,
 specific licenses, porting, etc.
 
-o http://www.freetype.org
+Our home page can be found at
 
-Holds the current  FreeType web page, which will  allow you to
-download  our  latest  development  version  and  read  online
-documentation.
-
-You can also contact us individually at:
-
-David Turner      <david.turner@freetype.org>
-Robert Wilhelm    <robert.wilhelm@freetype.org>
-Werner Lemberg    <werner.lemberg@freetype.org>
+https://freetype.org
 
 
 HarfBuzz
@@ -1989,6 +2031,24 @@ This Source Code Form is "Incompatible With Secondary Licenses", as
 defined by the Mozilla Public License, v. 2.0.
 
 
+MIT-0
+
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of this software and associated documentation files (the
+"Software"), to deal in the Software without restriction, including
+without limitation the rights to use, copy, modify, merge, publish,
+distribute, sublicense, and/or sell copies of the Software, and to
+permit persons to whom the Software is furnished to do so.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
+CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT,
+TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
+SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+
 OFL-1.1
 
 PREAMBLE
@@ -2076,39 +2136,45 @@ FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE.
 
 Unicode
 
-COPYRIGHT AND PERMISSION NOTICE (ICU 58 and later)
+UNICODE LICENSE V3
 
-Copyright (C) 1991-2020 Unicode, Inc. All rights reserved.
-Distributed under the Terms of Use in https://www.unicode.org/copyright.html.
+COPYRIGHT AND PERMISSION NOTICE
 
-Permission is hereby granted, free of charge, to any person obtaining
-a copy of the Unicode data files and any associated documentation
-(the "Data Files") or Unicode software and any associated documentation
-(the "Software") to deal in the Data Files or Software
-without restriction, including without limitation the rights to use,
-copy, modify, merge, publish, distribute, and/or sell copies of
-the Data Files or Software, and to permit persons to whom the Data Files
-or Software are furnished to do so, provided that either
-(a) this copyright and permission notice appear with all copies
-of the Data Files or Software, or
-(b) this copyright and permission notice appear in associated
-Documentation.
+Copyright Â© 1991-2026 Unicode, Inc.
 
-THE DATA FILES AND SOFTWARE ARE PROVIDED "AS IS", WITHOUT WARRANTY OF
-ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE
-WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
-NONINFRINGEMENT OF THIRD PARTY RIGHTS.
-IN NO EVENT SHALL THE COPYRIGHT HOLDER OR HOLDERS INCLUDED IN THIS
-NOTICE BE LIABLE FOR ANY CLAIM, OR ANY SPECIAL INDIRECT OR CONSEQUENTIAL
-DAMAGES, OR ANY DAMAGES WHATSOEVER RESULTING FROM LOSS OF USE,
-DATA OR PROFITS, WHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE OR OTHER
-TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR
-PERFORMANCE OF THE DATA FILES OR SOFTWARE.
+NOTICE TO USER: Carefully read the following legal agreement. BY
+DOWNLOADING, INSTALLING, COPYING OR OTHERWISE USING DATA FILES, AND/OR
+SOFTWARE, YOU UNEQUIVOCALLY ACCEPT, AND AGREE TO BE BOUND BY, ALL OF THE
+TERMS AND CONDITIONS OF THIS AGREEMENT. IF YOU DO NOT AGREE, DO NOT
+DOWNLOAD, INSTALL, COPY, DISTRIBUTE OR USE THE DATA FILES OR SOFTWARE.
 
-Except as contained in this notice, the name of a copyright holder
-shall not be used in advertising or otherwise to promote the sale,
-use or other dealings in these Data Files or Software without prior
-written authorization of the copyright holder.
+Permission is hereby granted, free of charge, to any person obtaining a
+copy of data files and any associated documentation (the "Data Files") or
+software and any associated documentation (the "Software") to deal in the
+Data Files or Software without restriction, including without limitation
+the rights to use, copy, modify, merge, publish, distribute, and/or sell
+copies of the Data Files or Software, and to permit persons to whom the
+Data Files or Software are furnished to do so, provided that either (a)
+this copyright and permission notice appear with all copies of the Data
+Files or Software, or (b) this copyright and permission notice appear in
+associated Documentation.
+
+THE DATA FILES AND SOFTWARE ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY
+KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT OF
+THIRD PARTY RIGHTS.
+
+IN NO EVENT SHALL THE COPYRIGHT HOLDER OR HOLDERS INCLUDED IN THIS NOTICE
+BE LIABLE FOR ANY CLAIM, OR ANY SPECIAL INDIRECT OR CONSEQUENTIAL DAMAGES,
+OR ANY DAMAGES WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS,
+WHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION,
+ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THE DATA
+FILES OR SOFTWARE.
+
+Except as contained in this notice, the name of a copyright holder shall
+not be used in advertising or otherwise to promote the sale, use or other
+dealings in these Data Files or Software without prior written
+authorization of the copyright holder.
 
 
 Unlicense
@@ -2148,6 +2214,30 @@ documentation for any purpose is hereby granted without fee, provided that
 the above copyright notice and this license appear in all source copies.
 THIS SOFTWARE IS PROVIDED "AS IS" WITHOUT EXPRESS OR IMPLIED WARRANTY OF
 ANY KIND. See https://dspguru.com/wide-open-license/ for more information.
+
+
+X11
+
+Permission to use, copy, modify, distribute, and sell this
+software and its documentation for any purpose is hereby granted
+without fee, provided that\n the above copyright notice appear in
+all copies and that both that copyright notice and this permission
+notice appear in supporting documentation, and that the name of
+the copyright holders not be used in advertising or publicity
+pertaining to distribution of the software without specific,
+written prior permission.  The copyright holders make no
+representations about the suitability of this software for any
+purpose.  It is provided "as is" without express or implied
+warranty.
+
+THE COPYRIGHT HOLDERS DISCLAIM ALL WARRANTIES WITH REGARD TO THIS
+SOFTWARE, INCLUDING ALL IMPLIED WARRANTIES OF MERCHANTABILITY AND
+FITNESS, IN NO EVENT SHALL THE COPYRIGHT HOLDERS BE LIABLE FOR ANY
+SPECIAL, INDIRECT OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES
+WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN
+AN ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION,
+ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF
+THIS SOFTWARE.
 
 
 Zlib

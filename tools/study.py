@@ -7,7 +7,7 @@ import subprocess
 
 from results import ROOT, OUT, build_data, build_report, campaign_report
 
-DEFAULT = ROOT / ".tools/Godot_v4.5.1-stable_win64_console.exe"
+DEFAULT = ROOT / ".tools/Godot_v4.8-stable_win64_console.exe"
 # Each tier has 64 attempts. Fresh uses the starting crew and max all eight.
 TIERS = {"novice": "16 0 0 fresh", "early": "16 0 1 fresh", "skilled": "16 0 2 fresh",
          "experienced": "8 0 1 max", "expert": "8 0 2 max", "overdrive": "8 1 2 max",

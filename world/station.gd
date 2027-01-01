@@ -192,6 +192,7 @@ func surface():
 		var mesh=PlaneMesh.new()
 		mesh.size=Vector2(35.0,35.0)
 		var floor_node=K.inst(walls,mesh,V,mat)
+		floor_node.layers|=Discharge.FieldMark.DECK_LAYER
 		floor_node.cast_shadow=GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
 	if arena.shape=="warehouse":Chambers.aisles(self)
 	for i in 4:

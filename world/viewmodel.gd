@@ -73,7 +73,9 @@ func make_view(label:String) -> SubViewport:
 	var view=SubViewport.new()
 	view.name=label
 	view.transparent_bg=true
-	view.mesh_lod_threshold=0.
+	# Keep the muzzle and sights sharp while skipping subdivisions smaller
+	# than a quarter of a pixel on the far side of the weapon.
+	view.mesh_lod_threshold=.25
 	view.screen_space_aa=Viewport.SCREEN_SPACE_AA_FXAA
 	view.render_target_update_mode=SubViewport.UPDATE_DISABLED
 	if full_view:view.world_3d=full_view.find_world_3d()

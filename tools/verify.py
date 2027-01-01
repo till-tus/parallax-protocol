@@ -7,7 +7,7 @@ import sys
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / ".work"
-DEFAULT = ROOT / ".tools/Godot_v4.5.1-stable_win64_console.exe"
+DEFAULT = ROOT / ".tools/Godot_v4.8-stable_win64_console.exe"
 UNITS = [("smoke",""),("fillet",""),("pendant",""),("thermal_layout",""),("handling",""),("ranks",""),("ratings",""),("loadouts",""),("threats",""),("interactions",""),("pairs",""),("specialists",""),("persistence",""),("continuity","short"),
          ("recovery",""),("economy","36"),("pacing",""),("sector_loot","12"),("sectors",""),("arenas","24"),("collision","20"),("spatial",""),
          ("optics","80"),("continuum","61"),("chambers",""),("experiments",""),("combat_timing",""),("dialogue",""),("coop",""),

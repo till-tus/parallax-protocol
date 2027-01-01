@@ -1,8 +1,9 @@
-"""Run a native replay with the actual scripts and assets in the exported EXE.
+"""Replay the actual scripts and assets in the exported EXE.
 
-Only the external test driver is staged. All res://game and res://world
-references resolve to the embedded pack, including its entry scene.
+The benchmark runs inside the executable. For external test scripts on
+stock Godot 4.8 releases, the editor mounts that same embedded pack.
 """
+from functools import cache
 from pathlib import Path
 import argparse
 import re
@@ -12,9 +13,19 @@ import time
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / ".work"
+GODOT = ROOT / ".tools/Godot_v4.8-stable_win64_console.exe"
 FIXTURES = ("flight_control", "flight", "survival", "closing", "benchmark", "first_session", "controls",
             "transactions", "lifecycle", "switching")
 FAIL = re.compile(r"^(?:FAIL |ERROR:|SCRIPT ERROR|CrashHandlerException)", re.MULTILINE)
+
+
+@cache
+def external_scripts(binary):
+    # Older builds need the external replay, while official 4.8 release
+    # templates intentionally disable --script and --main-pack.
+    help_text = subprocess.check_output([str(binary), "--headless", "--help"], cwd=ROOT,
+                                        creationflags=subprocess.CREATE_NO_WINDOW, timeout=15)
+    return b"-s, --script " in help_text
 
 
 def stage():
@@ -23,6 +34,8 @@ def stage():
         script = (ROOT / "tests" / f"{name}.gd").read_text(encoding="utf-8")
         script = script.replace("res://tests/", OUT.as_posix() + "/export_")
         script = script.replace("res://.work/", OUT.as_posix() + "/")
+        if name == "benchmark":
+            script = script.replace("res://game/benchmark.gd", (ROOT / "game/benchmark.gd").as_posix())
         (OUT / f"export_{name}.gd").write_text(script, encoding="utf-8")
 
 
@@ -37,12 +50,16 @@ def launch(path, case, tag, options, backend=None):
     hidden.dwFlags |= subprocess.STARTF_USESHOWWINDOW
     hidden.wShowWindow = subprocess.SW_HIDE
     # Reproduce the full load-then-close sequence at its captured size.
-    size = "1600x900" if case == "benchmark" else "1280x720"
+    size = "2560x1440" if case == "benchmark" else "1280x720"
     driver = [*options] if case == "benchmark" else ["--test", "--audio-test", "--out", OUT.as_posix(), "--tag",label, *options]
     args = [str(path), "--windowed", "--resolution", size, "--position", "-3400,-2100",
-            "--audio-driver", "Dummy", "--disable-vsync",
-            "--log-file", log.as_posix(), "--script", (OUT / f"export_{case}.gd").as_posix(),
-            "--quit-after", "32000", "--", *driver]
+            "--audio-driver", "Dummy", "--disable-vsync", "--log-file", log.as_posix(), "--quit-after", "32000"]
+    if case == "benchmark" and not external_scripts(path):
+        args.extend(["--borderless", "--", "--benchmark", *driver])
+    else:
+        if not external_scripts(path):
+            args[:1] = [str(GODOT.resolve(strict=True)), "--main-pack", str(path)]
+        args.extend(["--script", (OUT / f"export_{case}.gd").as_posix(), "--", *driver])
     if backend:
         args[1:1] = ["--rendering-driver", backend]
     proc = subprocess.run(args, cwd=ROOT, timeout=600, startupinfo=hidden)
@@ -81,7 +98,7 @@ def main():
                     if not launch(path,"closing",tag+"_"+mode,opts,args.driver):
                         return 1
             elif case == "benchmark":
-                if not launch(path,case,tag,["2","420","all","--loop","--audio-test"],args.driver):
+                if not launch(path,case,tag,["--audio-test"],args.driver or "d3d12"):
                     return 1
             elif case == "survival":
                 if not launch(path,case,tag,["--hero","7","--tier","1","--lab","--limit","40","--seed","129623","--stride","10"],args.driver):

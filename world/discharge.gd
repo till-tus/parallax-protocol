@@ -4,6 +4,7 @@ extends Node3D
 # after Continue. Build the meshes once, outside the weapon's firing path.
 const K=preload("res://world/kit.gd")
 const Field=preload("res://world/experiment_field.gdshader")
+const FieldMark=preload("res://world/field_mark.gd")
 const Y=Vector3.UP
 const X=Vector3.RIGHT
 const Z=Vector3.BACK
@@ -13,6 +14,7 @@ var zone:int
 var f:Dictionary
 var field:ShaderMaterial
 var marker:MeshInstance3D
+var imprint:FieldMark
 var shield:Node3D
 var vapor:Node3D
 var steam:ShaderMaterial
@@ -35,6 +37,11 @@ func setup(deck,spec):
 		floor_ring.size=Vector2.ONE*2.
 		marker=K.inst(self,floor_ring,f.base+Y*(.048+.002*index),field)
 		marker.scale=Vector3.ONE*(12. if zone!=2 else (8.6 if f.hot else 9.5))
+		if zone in [1,2] and deck.quality==2 and RenderingServer.get_rendering_device():
+			imprint=FieldMark.new()
+			imprint.setup(f,zone==2)
+			add_child(imprint)
+			field.set_shader_parameter("inner_waves",false)
 	match zone:
 		0:
 			beam=K.node(self)
@@ -103,6 +110,7 @@ func setup(deck,spec):
 func advance(s,t:float,motion:float,flashes:bool):
 	visible=s!=null
 	if not visible:return
+	if imprint:imprint.advance(s,t,motion,flashes)
 	if field:
 		var shade=["","719bff","78eaff","c091ff"][zone]
 		if s.get("push",false) or s.get("steam",false):shade="ff9554"

@@ -94,6 +94,32 @@ func group(z:int,quality:int):
 	m.world.render(.012,false,1.)
 	for b in rounds:check(m.world.balls[b.uid].get_meta("good"),"return fire uses friendly shell")
 	await save(name+"_return")
+	var cap=[0,5,10][quality]
+	check(effects.tails.size()==cap,"bounded path history")
+	check(effects.wake.visible_instance_count==rounds.size()-cap,"one trail per shot")
+	if cap:
+		var first:Trail3D=effects.tails[rounds[0].uid]
+		for i in 12:
+			for b in rounds:
+				b.pos+=Vector3(.17,.042*cos(i*.45),-.235)
+			m.world.render(.016,false,1.)
+			await RenderingServer.frame_post_draw
+		check(first.get_current_length()>1. and first.get_current_length()<first.max_length+.01,"curved path length")
+		check(first.position.is_equal_approx(rounds[0].pos),"trail head follows the projectile")
+		await save(name+"_curve")
+		rounds[0].pos.x-=8.
+		m.world.render(.016,false,1.)
+		await RenderingServer.frame_post_draw
+		check(first.get_current_length()<.01,"no streak across a portal")
+		m.world.flashes=false
+		check(effects.ribbon.get_shader_parameter("gain")<.5,"reduced highlights")
+		m.world.render(.016,false,0.)
+		check(effects.tails.is_empty() and effects.spare_tails.size()==cap,"zero motion releases trails")
+		m.world.render(.016,false,1.)
+		check(effects.tails.size()==cap and effects.spare_tails.is_empty(),"reuse path nodes")
+	g.orbs.clear()
+	m.world.render(.016,false,1.)
+	check(effects.tails.is_empty() and effects.wake.visible_instance_count==0,"clear all traces")
 
 func start():
 	var args=OS.get_cmdline_user_args()

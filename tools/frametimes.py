@@ -1,21 +1,20 @@
-"""Replay fixed solo or paired combat on the embedded Windows game.
+"""Run one 1440p Cinematic replay on Direct3D 12 by default.
 
-Run from the project with Python 3.10+ and an exported binary. All test saves
-stay in memory. GPU work uses the real card in an off-screen window.
-Raw timings and per-run summaries go to .work. See docs/Graphics.md.
+Six local co-op fights and a solo wave run with an in-memory profile.
+Use Python 3.10+ and an exported Windows game. GPU work uses the real
+card in an off-screen window. Raw timings and summaries go to .work.
 """
 import argparse
 import csv
 import hashlib
 import math
 import re
-import shutil
 import statistics
 import subprocess
 from collections import defaultdict
 from pathlib import Path
 
-from release_playtest import ROOT, OUT, FAIL, stage
+from release_playtest import ROOT, OUT, FAIL, stage, external_scripts
 
 GAME = "Parallax Protocol.exe"
 SIZES = {1440: (2560, 1440), 1080: (1920, 1080)}
@@ -114,15 +113,25 @@ def launch(binary, name, driver, frames, zone, gpu, default, preset, height, duo
     extra = ["all", "--loop"] if zone is None else [str(zone)]
     cmd = [str(binary), "--windowed", "--borderless", "--resolution", f"{SIZES[height][0]}x{height}",
            "--position", "-3400,-2100", "--audio-driver", "Dummy", "--disable-vsync",
-           "--log-file", log.as_posix(), "--script", (OUT/"export_benchmark.gd").as_posix(),
-           "--quit-after", "18000"]
+           "--log-file", log.as_posix(), "--quit-after", "18000"]
     if not default:
         cmd.extend(["--rendering-driver", driver])
     if gpu:
         cmd.append("--gpu-profile")
-    cmd.extend(["--", str(preset), str(frames), *extra, "--audio-test", f"--native{height}", "--timings", raw.as_posix()])
-    if duo:
-        cmd.append("--duo")
+    legacy = external_scripts(binary)
+    if legacy:
+        cmd.extend(["--script", (OUT/"export_benchmark.gd").as_posix(), "--"])
+    else:
+        cmd.extend(["--", "--benchmark"])
+    # Exercise the portable launcher's defaults on the ordinary path.
+    # Only send positional overrides for custom runs and older releases.
+    if legacy or (preset, frames, zone, height, duo) != (2, 420, None, 1440, True):
+        cmd.extend([str(preset), str(frames), *extra, f"--native{height}"])
+        if duo:
+            cmd.append("--duo")
+    if not legacy:
+        cmd.extend(["--report", (OUT / f"{name}.txt").as_posix()])
+    cmd.extend(["--audio-test", "--timings", raw.as_posix()])
     if late:
         cmd.append("--late")
     if cap:
@@ -162,15 +171,17 @@ def launch(binary, name, driver, frames, zone, gpu, default, preset, height, duo
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--build", type=Path, default=ROOT / "dist")
-    parser.add_argument("--make-kit", action="store_true", help="Place the standalone 1080p replay and Windows launcher beside the selected release, then exit")
+    parser.add_argument("--make-kit", action="store_true", help="Place the one-click 1440p launcher beside the Windows game, then exit")
     parser.add_argument("--tag", default="compare")
-    parser.add_argument("--drivers", nargs="+", choices=("vulkan", "d3d12"), default=["vulkan", "d3d12"])
-    parser.add_argument("--rounds", default=3, type=int)
+    parser.add_argument("--drivers", nargs="+", choices=("vulkan", "d3d12"))
+    parser.add_argument("--rounds", default=1, type=int)
     parser.add_argument("--frames", type=int, default=420)
     parser.add_argument("--zone", type=int, choices=range(len(ZONES)))
     parser.add_argument("--presets", nargs="+", type=int, choices=range(3), default=[2])
     parser.add_argument("--height", type=int, choices=SIZES, default=1440)
-    parser.add_argument("--duo", action="store_true", help="Use two pilots in all six campaign fights")
+    seats = parser.add_mutually_exclusive_group()
+    seats.add_argument("--duo", action="store_true", default=True, help="Use two pilots in campaign fights (default)")
+    seats.add_argument("--solo", dest="duo", action="store_false", help="Use one pilot in campaign fights")
     parser.add_argument("--late", action="store_true", help="Use fifth-sector Meltdown formations and upgraded loadouts with --duo")
     parser.add_argument("--cap", type=int, default=0, help="Exercise the in-game limiter with V-Sync off")
     parser.add_argument("--fsr", type=int, choices=(85, 70), help="Override the preset room resolution with first-generation FSR")
@@ -179,12 +190,16 @@ def main():
     parser.add_argument("--gpu-load", action="store_true", help="Measure the game's Windows 3D engine use and both viewport timings in one --zone")
     parser.add_argument("--default", action="store_true", help="Check the configured renderer without overriding it")
     args = parser.parse_args()
+    if not args.drivers:
+        args.drivers = ["vulkan" if args.default else "d3d12"]
     if args.make_kit:
-        folder = (args.build / GAME).resolve(strict=True).parent
-        shutil.copyfile(ROOT/"tests"/"benchmark.gd", folder/"Benchmark.gd")
+        game = (args.build / GAME).resolve(strict=True)
+        if external_scripts(game):
+            parser.error("The one-click launcher needs the embedded replay. Use the Python runner for older builds.")
+        folder = game.parent
         launcher = (ROOT/"tools"/"Benchmark.cmd").read_text(encoding="ascii")
-        (folder/"Benchmark 1080p.cmd").write_bytes(launcher.replace("\n", "\r\n").encode("ascii"))
-        print("Portable replay ready in", folder)
+        (folder/"Benchmark 1440p.cmd").write_bytes(launcher.replace("\n", "\r\n").encode("ascii"))
+        print("1440p replay ready in", folder)
         return
     if not re.fullmatch(r"[a-zA-Z0-9_]+", args.tag) or not 1 <= args.rounds <= 20 or not 20 <= args.frames <= 900:
         parser.error("Use a simple test name, 1–20 rounds and 20–900 frames.")
@@ -199,7 +214,9 @@ def main():
     if args.gpu_load and args.zone is None:
         parser.error("Use --zone with --gpu-load to isolate one scene.")
     builds = [("before", args.build), ("after", args.compare)] if args.compare else [("game", args.build)]
-    stage()
+    OUT.mkdir(exist_ok=True)
+    if any(external_scripts((path / GAME).resolve(strict=True)) for _, path in builds):
+        stage()
     for key, path in builds:
         binary = (path / GAME).resolve(strict=True)
         print(key, binary, hashlib.sha256(binary.read_bytes()).hexdigest(), flush=True)

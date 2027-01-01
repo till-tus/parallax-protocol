@@ -1,4 +1,31 @@
-# Graphics and frame times · Windows 1.4 · 25 December 2026
+# Graphics and frame times
+
+## Godot 4.8 · Windows 1.7.1 · 2 January 2027
+
+Run **Benchmark 1440p.cmd** beside the game. It runs once and writes **Benchmark 1440p.txt** in the same folder. The game uses a temporary profile, so the replay leaves your saved run and graphics settings alone.
+
+The [replay](../game/benchmark.gd) runs six co-op fights with both pilots on this PC, then wave 34 of Continuum solo. Each fight gets 110 warm-up frames and 420 timed frames. The results pool the six campaign fights and report the solo wave separately. The 5% and 1% lows use the mean time of the slowest frames in each group, rounding the frame count up.
+
+### One 1440p pass per build
+
+The Windows builds ran on a Radeon RX 7600 with Direct3D 12 and Forward+. Both used native 2560 × 1440, Cinematic, TAA, 4× weapon MSAA, V-Sync off and no frame cap. All seven fights matched on final combat state, peak enemies and peak projectiles. The [logs and raw frame times](evidence/Godot48.zip) include the build hashes and all warm-up frames.
+
+| Fight | Build | Average FPS | 5% low | 1% low |
+|---|---|---:|---:|---:|
+| Campaign | 1.6.2 · Godot 4.5.1 | 98.88 | 81.07 | 64.64 |
+| Campaign | 1.7.1 · Godot 4.8 | 102.95 | 84.09 | 69.35 |
+| Wave 34 | 1.6.2 · Godot 4.5.1 | 93.18 | 57.39 | 28.97 |
+| Wave 34 | 1.7.1 · Godot 4.8 | 101.56 | 84.33 | 67.54 |
+
+Across all 2,940 timed frames, the average rose from 98.03 to 102.75 FPS. Optics was the only room with a lower average, moving from 98.30 to 97.65 FPS. Background browser activity and shader cache state can affect a single pass. In particular, the wave 34 1% low covers just five frames, including an 85.6 ms frame on 1.6.2. These measurements describe the two builds on this PC.
+
+The first 4.8 build used one large area light along each glazed wall. The three affected fights ran 15–17% slower. Version 1.7.1 keeps the original local lights and the floor shader’s window reflections. The new contact shadows, guided projectile trails and projected field markings stay enabled on Cinematic. Mesh detail follows projected size, with a tighter threshold for the weapon.
+
+For frame-by-frame data, run `python tools/frametimes.py` from the project root. This uses the same one-pass defaults and puts the logs, raw timings and summaries in `.work`. To place the launcher beside a fresh export, run `python tools/frametimes.py --make-kit`.
+
+## Archive · Windows 1.4 · 25 December 2026
+
+The following measurements and launcher instructions describe the earlier 1.4 packages.
 
 [Windows x64 game](../dist/Optimized/Parallax%20Protocol.exe) · [Game and benchmark ZIP](../dist/Parallax-Protocol-Optimized.zip) · [Results](evidence/optimized/Results.csv) · [Room statistics](evidence/optimized/Workload.csv) · [Raw timings and logs](evidence/optimized/FrameTimes.zip)
 

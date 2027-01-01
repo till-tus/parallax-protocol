@@ -1,5 +1,16 @@
 # Verification • Parallax Protocol
 
+## Windows 1.7.1 · Godot 4.8 · 2 January 2027
+
+The [Windows game](../dist/Parallax%20Protocol.exe) reports 1.7.1.0. Its embedded pack passed the [resource audit](../tools/audit_release.gd) for all 501 files. On the Vulkan startup path the executable entered combat, fired seven shots for 149 damage, played a radio cue and restored a checkpoint. The [1440p comparison](Graphics.md) used Direct3D 12 on the same RX 7600.
+
+- **Save compatibility.** Six live saves generated with 1.6.2 matched their original combat state over 300 further ticks each. The 1.6.2 code could also read the resaved copies. The final pack passed 783 checks on 35 earlier checkpoints. Tests used isolated files and in-memory profiles.
+- **LAN.** The final pack passed 113 co-op checks and 26 loopback session checks, including version mismatch handling. Use the same build on both PCs.
+- **Graphics.** All ten targeted suites passed after the final lighting and mesh detail changes. These covered lighting, assembly, weapon displays, field markings, trails, swaps, display settings, HUD positions, retained readouts and loading. The test display only supported SDR. The HDR preference and fallback were verified.
+- **Campaign.** The full 4.8 regression run before the last lighting adjustment passed 61 of 62 suites. The fresh-profile pilot on seed 129623 failed the victory assertion. The 1.6.2 control and the 4.8 pilot matched all 40 room results, 593 eliminations and defeat by Event Horizon on tick 51,152. With lab research unlocked, the 4.8 pilot passed 254 of 254 checks, including all 41 fights, a resume and five guardians.
+
+## Earlier Windows builds
+
 Tests on 24 December 2026 ran on Windows x64 with a Radeon RX 7600 and Godot 4.5.1 Forward+ over Vulkan and Direct3D 12. Tests use memory profiles or separate files in the project's `.work` folder. This is an automated and visual check on one machine.
 
 ## Windows 1.2 · Specialist labs and paired charms

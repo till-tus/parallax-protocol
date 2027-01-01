@@ -11,9 +11,9 @@ config_version=5
 [application]
 
 config/name="Parallax Protocol"
-config/version="1.6.2"
+config/version="1.7.1"
 run/main_scene="res://game.tscn"
-config/features=PackedStringArray("4.5")
+config/features=PackedStringArray("4.8", "Forward Plus")
 boot_splash/bg_color=Color(0.0235294, 0.0509804, 0.113725, 1)
 boot_splash/image="res://assets/startup.png"
 config/icon="res://assets/icon.svg"
@@ -31,8 +31,18 @@ window/size/window_height_override=810
 window/stretch/mode="canvas_items"
 window/stretch/aspect="expand"
 
+[input]
+
+ui_toggle_fullscreen={
+"deadzone": 0.5,
+"events": []
+}
+
 [rendering]
 
+lights_and_shadows/contact_shadow/enabled=true
+lights_and_shadows/contact_shadow/shadow_length=0
+lights_and_shadows/multi_bounce_occlusion/enabled=true
 lights_and_shadows/directional_shadow/soft_shadow_filter_quality=3
 limits/spatial_indexer/threaded_cull_minimum_instances=4096
 anti_aliasing/quality/use_taa=true

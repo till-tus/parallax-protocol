@@ -5,6 +5,7 @@ const Dissolution=preload("res://world/dissolution.gd")
 const Flares=preload("res://world/afterglow.gdshader")
 const Dust=preload("res://world/motes.gdshader")
 const Wake=preload("res://world/wake.gdshader")
+const FlightPath=preload("res://world/flight_path.gdshader")
 const K=preload("res://world/kit.gd")
 const Orb=preload("res://game/orb.gd")
 const Bot=preload("res://game/bot.gd")
@@ -30,11 +31,15 @@ var clock:=0.
 var quality=2
 var particles=0
 var light_pool=[]
-var tails={}
+var tails:Dictionary[int,Trail3D]={}
+var spare_tails:Array[Trail3D]=[]
+var ribbon=ShaderMaterial.new()
+var trail_limit:=0
 var flashes=true:
 	set(value):
 		if flashes==value:return
 		flashes=value
+		ribbon.set_shader_parameter("gain",1. if value else .42)
 		if not flashes:
 			for spec in light_pool:
 				spec[1]=0.
@@ -76,6 +81,11 @@ func node(mat:ShaderMaterial,mesh:MultiMesh):
 
 func setup(g,quality_level:int):
 	quality=quality_level
+	# Save the path history for shots that actually change course. Even at
+	# the projectile cap, the remaining streaks still cost one draw.
+	trail_limit=[0,5,10][quality]
+	ribbon.shader=FlightPath
+	ribbon.set_shader_parameter("gain",1. if flashes else .42)
 	stage=g.run.zone()
 	rng.seed=g.run.stage_seed(228195)
 	if quality>0:
@@ -235,6 +245,35 @@ func streak(index:int,a:Vector3,b:Vector3,width:float,c:Color):
 	wake.set_instance_color(index,c)
 	wake.set_instance_custom_data(index,Color(to.x,to.y,to.z,width))
 
+func follow(b:Orb,p:Vector3,c:Color) -> bool:
+	var trail:Trail3D=tails.get(b.uid)
+	if not trail:
+		if tails.size()>=trail_limit:return false
+		if spare_tails.is_empty():
+			trail=Trail3D.new()
+			trail.limit_mode=Trail3D.LIMIT_MODE_MAX_LENGTH
+			trail.min_section_length=.16
+			trail.tiling_mode=LineBase3D.TILING_MODE_STRETCH
+			trail.material_mode=LineBase3D.MATERIAL_MODE_CUSTOM
+			trail.material=ribbon
+			trail.cast_shadow=GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
+			trail.position=p
+			add_child(trail)
+		else:
+			trail=spare_tails.pop_back()
+			trail.clear()
+			trail.position=p
+			trail.show()
+		tails[b.uid]=trail
+		trail.width=b.radius*(1.35 if b.kind=="disc" else 1.85)
+		trail.max_length=3.6 if b.kind in ["disc","rocket"] else 2.35
+	# A portal moves the head instantly. Never draw across the room to it.
+	elif trail.position.distance_squared_to(p)>16.:
+		trail.clear()
+	trail.position=p
+	if trail.color!=c:trail.color=c
+	return true
+
 func advance(dt:float,g,motion:float,orbs:Dictionary={}):
 	clock+=dt
 	vigor=.67+.33*motion
@@ -257,6 +296,12 @@ func advance(dt:float,g,motion:float,orbs:Dictionary={}):
 		else:
 			elem[0].material_override.set_shader_parameter("time",elem[1])
 	var ix=0
+	for uid in tails.keys():
+		if motion>0. and orbs.has(uid) and orbs[uid].visible:continue
+		var trail=tails[uid]
+		trail.hide()
+		spare_tails.append(trail)
+		tails.erase(uid)
 	for b:Orb in g.orbs:
 		var len=clampf(b.vel.length()*.078,.3,2.1)*minf(1.,b.age*16.)
 		if b.kind in ["rocket","disc","ember","crescent"]:len*=1.6
@@ -275,6 +320,9 @@ func advance(dt:float,g,motion:float,orbs:Dictionary={}):
 			p=projectile.position
 			size=projectile.scale.x
 			len*=size
+			if trail_limit and motion>0. and b.friendly and b.kind in ["return","rocket","disc","swarm","bomb","cluster","drone"]:
+				if b.kind=="return":c=Color("4bffe2",c.a)
+				if follow(b,p,c):continue
 		var destination=p-b.vel.normalized()*len
 		streak(ix,p,destination,b.radius*2.13*size,c)
 		ix+=1

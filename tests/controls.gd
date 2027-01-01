@@ -208,9 +208,22 @@ func test_frame_limit():
 		saved.read()
 		check(saved.config.world_scale==index,"world scale persisted")
 		if index==1:await snap("fsr")
+	var hdr=point_for("toggle_hdr_output")
+	pointer(hdr,1)
+	pointer(hdr,0)
+	saved.read()
+	check(cfg.hdr_output and saved.config.hdr_output,"HDR preference persists")
+	var shortcut=InputEventKey.new()
+	shortcut.pressed=true
+	shortcut.physical_keycode=KEY_ENTER
+	shortcut.alt_pressed=true
+	m._input(shortcut)
+	check(cfg.fullscreen and cfg.hdr_output and m.phase=="settings","Alt+Enter toggles only fullscreen")
+	m._input(shortcut)
 	m.act("reset_settings")
 	m.act("confirm")
 	check(Engine.max_fps==0 and cfg.fps_limit==0,"reset restores uncapped")
+	check(not cfg.hdr_output,"default display is SDR")
 
 func test():
 	m=Main.new()

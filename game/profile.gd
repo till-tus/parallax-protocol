@@ -16,7 +16,7 @@ const MAX_FPS=360
 const DEFAULT_SETTINGS={
 	"sound":0.84, "music":0.54, "master":0.85, "look":0.00185, "fov":72.0,
 	"motion":0.82, "invert":false, "fullscreen":false, "quality":2, "vsync":true,
-	"fps_limit":0, "limit_background":true, "world_scale":0,
+	"fps_limit":0, "limit_background":true, "world_scale":0, "hdr_output":false,
 	"damage_text":true, "crosshair":0, "flashes":true, "film_grain":false,
 	"weapon_size":1.0, "ui_scale":1, "hints":true, "paint":0, "hero":0, "difficulty":0,
 	"voice_volume":0.92,"subtitles":true,"toggle_focus":false,"gamepad":1.0,"show_fps":false,"wheel_swap":true,

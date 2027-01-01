@@ -171,6 +171,10 @@ func use_settings(boot:bool=false):
 	vm.weapon_scale=cfg.weapon_size
 	if world:world.flashes=cfg.flashes
 	if not testing:
+		if get_window().hdr_output_requested!=cfg.hdr_output:
+			get_window().hdr_output_requested=cfg.hdr_output
+			vm.full_view.use_hdr_2d=cfg.hdr_output
+			vm.combat_view.use_hdr_2d=cfg.hdr_output
 		var fullscreen=DisplayServer.window_get_mode() in [DisplayServer.WINDOW_MODE_FULLSCREEN,DisplayServer.WINDOW_MODE_EXCLUSIVE_FULLSCREEN]
 		if cfg.fullscreen!=fullscreen and (not boot or cfg.fullscreen):
 			DisplayServer.window_set_mode(DisplayServer.WINDOW_MODE_FULLSCREEN if cfg.fullscreen else DisplayServer.WINDOW_MODE_WINDOWED)
@@ -179,7 +183,9 @@ func use_settings(boot:bool=false):
 	if not testing or scripted_inputs:apply_frame_limit()
 	audio.apply_settings()
 	get_viewport().msaa_3d=Viewport.MSAA_DISABLED
-	get_viewport().mesh_lod_threshold=[2.,1.25,0.][cfg.quality]
+	# Subpixel chord error keeps the silhouette intact without rasterizing
+	# full-resolution curves on distant instruments and ceiling fittings.
+	get_viewport().mesh_lod_threshold=[2.,1.25,.55][cfg.quality]
 	get_viewport().use_taa=cfg.quality==2
 	get_viewport().screen_space_aa=Viewport.SCREEN_SPACE_AA_FXAA if cfg.quality<2 else Viewport.SCREEN_SPACE_AA_DISABLED
 	update_resolution()
@@ -792,6 +798,11 @@ func _input(e):
 		return
 	if not e is InputEventKey or not e.pressed:return
 	var key=e.physical_keycode if e.physical_keycode else e.keycode
+	# Route the engine's new fullscreen shortcut through the saved option.
+	# Otherwise Alt+Enter can also accept a focused menu item.
+	if e.alt_pressed and key in [KEY_ENTER,KEY_KP_ENTER]:
+		if not e.echo and change_key.is_empty():act("toggle_fullscreen")
+		return
 	if offer_menu:
 		if key in [KEY_SPACE,KEY_R,KEY_W,KEY_A,KEY_S,KEY_D] or (key>=KEY_1 and key<=KEY_8):return
 		if guarding and key in [KEY_ENTER,KEY_KP_ENTER]:return

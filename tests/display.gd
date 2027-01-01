@@ -25,6 +25,15 @@ func test():
 	cfg.fullscreen=false
 	cfg.limit_background=true
 	m.testing=false
+	print("HDR supported on test display ",DisplayServer.window_is_hdr_output_supported())
+	for requested in [true,false]:
+		cfg.hdr_output=requested
+		m.use_settings()
+		await RenderingServer.frame_post_draw
+		check(root.hdr_output_requested==requested,"HDR follows preference")
+		check(m.vm.full_view.use_hdr_2d==requested and m.vm.combat_view.use_hdr_2d==requested,"match both weapon viewports")
+		if not DisplayServer.window_is_hdr_output_supported():
+			check(not DisplayServer.window_is_hdr_output_enabled(),"SDR fallback")
 	for sync in [false,true,false]:
 		for limit in [0,60,162,360]:
 			cfg.vsync=sync

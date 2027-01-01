@@ -140,6 +140,8 @@ func review(z,quality):
 	m.hud.visible=false
 	var deck=m.world.stage
 	n_decks+=1
+	expect(deck.get_node("KeyLight").shadow_contact_shadows_allow==(quality==2),"contact shadow tier")
+	expect(not m.vm.full_view.get_node("KeyLight").shadow_contact_shadows_allow,"no duplicate weapon shadow pass")
 	if z in [0,2,4]:await windows(z,quality)
 	if quality==2:
 		for i in (2 if z==2 else 1):await receptor(z,i)

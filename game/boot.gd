@@ -12,12 +12,18 @@ class PresentationCheck extends Logger:
 			failed+=1
 
 func _ready():
+	var args=OS.get_cmdline_user_args()
+	if not args.is_empty() and args[0]=="--benchmark":
+		# Enter before opening a profile or creating the loading overlay.
+		var replay=load("res://game/benchmark.gd").new()
+		add_child(replay)
+		replay.call_deferred("begin",args.slice(1))
+		return
 	var layer=CanvasLayer.new()
 	layer.layer=100
 	add_child(layer)
 	var loading=Loading.new()
 	layer.add_child(loading)
-	var args=OS.get_cmdline_user_args()
 	var driver=RenderingServer.get_current_rendering_driver_name()
 	if OS.has_feature("windows") and not OS.has_feature("editor") and driver=="vulkan" and "--display-fallback" not in args:
 		var probe=PresentationCheck.new()

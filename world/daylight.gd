@@ -40,6 +40,8 @@ func setup(room,floor_finish):
 	if deck.quality==0 or deck.run.is_safe():return
 	if deck.zone in [0,2,4]:
 		var color=["ffc37e","a1dfff","ffb675","edafff","ffdfa3","eb8fff"][deck.zone]
+		# The ceramic shader supplies the continuous window reflection.
+		# Local fills avoid shading the entire chamber with an area light.
 		for i in 4:
 			var lamp=Studio.light(deck,Vector3(-11.969*lane.x,lane.w-.556,(-12.1+8.1*i)*lane.x),color,1.956,13.964)
 			lamp.omni_attenuation=.915

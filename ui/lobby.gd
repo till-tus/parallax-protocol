@@ -368,6 +368,7 @@ const PREF_NOTES={
 	"fps_limit":"Drag left to uncap. V-Sync can still limit FPS to the display refresh rate.",
 	"limit_background":"Limit the game to 30 FPS when another window has focus.",
 	"world_scale":"FSR upscales the room to save GPU time. Your weapon and interface stay sharp.",
+	"hdr_output":"Auto uses HDR when your display and Windows support it. Otherwise the game stays in SDR.",
 	"flashes":"Reduce bright weapon bursts and impact flashes. Attack warnings remain visible.",
 	"show_fps":"Show a frames-per-second counter during play.",
 	"ui_scale":"Resize menus and HUD elements while keeping the crosshair centered.",
@@ -383,7 +384,7 @@ const RANGE_NOTES=[
 const QUALITY_NOTES=[
 	"Simplified lighting and edge smoothing. The default 3D scale is 78%.",
 	"Edge smoothing, glow and dynamic shadows. The default 3D scale is 100%.",
-	"Use temporal anti-aliasing, soft shadows, reflections and volumetric light."
+	"Temporal anti-aliasing, contact shadows, reflections and volumetric light."
 ]
 
 func display_preset(cfg):
@@ -394,9 +395,12 @@ func display_preset(cfg):
 	mono(p,"PRESET   /   "+["ECONOMY","BALANCED","CINEMATIC"][q],17,TURQ)
 	var pixels=get_window().size
 	txt(p+Vector2(0,63),"%d × %d"%[pixels.x,pixels.y],48,MILK)
-	mono(p+Vector2(271,57),"%d%% 3D SCALE"%roundi(get_viewport().scaling_3d_scale*100.),17,ICE)
+	mono(p+Vector2(286,37),"%d%% 3D SCALE"%roundi(get_viewport().scaling_3d_scale*100.),17,ICE)
 	var hz=DisplayServer.screen_get_refresh_rate(get_window().current_screen)
-	if hz>0.:mono(p+Vector2(468,57),"%d HZ DISPLAY"%roundi(hz),17,ICE)
+	if hz>0.:mono(p+Vector2(286,63),"%d HZ DISPLAY"%roundi(hz),17,ICE)
+	var hdr="HDR off"
+	if cfg.hdr_output:hdr="HDR active" if DisplayServer.window_is_hdr_output_enabled() else "HDR auto"
+	button("toggle_hdr_output",Rect2(p+Vector2(503,21),Vector2(196,44)),hdr,"normal","",19)
 	var percent=main.WORLD_SCALES[cfg.world_scale]
 	var label="Preset scale" if not percent else "FSR %d%%"%percent
 	button("cycle_world_scale",Rect2(p+Vector2(718,21),Vector2(254,44)),label,"normal","refresh",19)
@@ -492,6 +496,9 @@ func settings_screen():
 		if cursor()=="cycle_world_scale":
 			selected="world_scale"
 			title="3D scale"
+		elif cursor()=="toggle_hdr_output":
+			selected="hdr_output"
+			title="HDR output"
 	if cursor() in ["reset_settings","legal","controls"]:
 		selected=cursor()
 		title={"reset_settings":"Restore defaults","legal":"Credits & licenses","controls":"Remap controls"}[selected]
@@ -534,7 +541,7 @@ func licenses_screen():
 	mark(Vector2(354,444),150,YELLOW)
 	var lines=[
 		["Parallax Protocol","An original first-person roguelite aboard a research station fractured by its own experiment."],
-		["Engine","Powered by Godot Engine 4.5.1. Copyright © 2014–present Godot Engine contributors, © 2007–2014 Juan Linietsky, Ariel Manzur."],
+		["Engine","Powered by Godot Engine %s. Copyright © 2014–present Godot Engine contributors, © 2007–2014 Juan Linietsky, Ariel Manzur."%Engine.get_version_info().string.get_slice("-",0)],
 		["Typefaces","Barlow Condensed, Space Grotesk, IBM Plex Mono and Orbitron. Distributed under the SIL Open Font License."],
 		["Production","Original procedural geometry and shaders. Crew and cover artwork created with OpenAI ImageGen. Music, effects and voices created with Sound."]]
 	for i in lines.size():

@@ -20,6 +20,7 @@ func setup(profile):
 	render_target_update_mode=SubViewport.UPDATE_WHEN_VISIBLE
 	screen_space_aa=Viewport.SCREEN_SPACE_AA_FXAA
 	var cfg=profile.config
+	use_hdr_2d=cfg.hdr_output
 	msaa_3d=[Viewport.MSAA_DISABLED,Viewport.MSAA_2X,Viewport.MSAA_4X][cfg.quality]
 	mesh_lod_threshold=.4
 	add_child(camera)
